@@ -1,5 +1,9 @@
 # Release and addition history
 
+## Unreleased — 2026-11-26
+
+- Added [A version-specific vector inconsistency in a wire-medium impedance derivation](artifacts/wire-medium-impedance-version-vector-review/README.md), a source review with a bounded symbolic substitution independently checked by AI. It compares arXiv v1 with an ISCTE-deposited journal-formatted copy: their printed `u_p` x-components differ, the journal figure points opposite to its Eq. (11), and literal dense-TEM substitution yields opposite signs for the derived `-E_x/H_y`; both Eq. (22)s label `-E_y/H_x` despite the declared TM field components. No intended correction, Version-of-Record status, physical consequence, novelty, priority, human specialist review, peer review, tag or licence is claimed.
+
 ## Unreleased — 2026-11-20
 
 - Prime-blind log-height artifact 0.3.0 adds a finite illustration of the existing comparison: the positive-real-axis addresses of Gaussian primes 3 and 23 are 28 and 2,048, with the same phase and different height gaps under the two rules. This explains the constructions without extending the infinite-tail proof or claiming novelty or classification. The [companion article](https://rgd.cx/articles/two-ways-to-connect-a-tail-of-gaussian-primes) follows this pair through both constructions.
