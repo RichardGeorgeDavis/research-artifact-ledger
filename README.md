@@ -17,6 +17,8 @@ Research artifacts added later must identify their question, bounded claim, sour
 
 - [A printed unitary-baseline mismatch in a CSL interference comparison](artifacts/csl-interference-unitary-baseline/README.md) — `source review`, `bounded derivation`, `independently checked` (AI); Eq. (7) is not Eq. (15) at `D=1` in the pinned source, and the mass-proportional CSL factor has a finite large-separation limit. No correction, experimental sensitivity, measurement-problem solution, novelty or priority claim is made.
 
+- [A finite threshold leaves a bounded QMUPL Born-weight error](artifacts/qmupl-finite-threshold-born-bound/README.md) — `source review`, `bounded derivation`, `independently checked` (AI); for the named spin-½ two-branch model the finite-threshold weight error is below `1/(exp(2b)+1)`, with that value an unattained supremum for an open starting interval. No general Born-rule derivation or fixed-physical-deadline guarantee is claimed.
+
 - [A sample-size factor missing from a displayed relative-lift variance](artifacts/relative-lift-sample-size-factor/README.md) — `source review`; the currently served article figure omits sample-size divisors defined in its preceding figure. A bounded delta-method derivation and current Eppo comparison support a correction under independent-groups assumptions; no historical-version, author-intent, implementation or downstream-use claim is made.
 
 - [A zero-opacity FLAM3 setting changes a fixed-seed trajectory](artifacts/flam3-fixed-seed-final-opacity/README.md) — `reproduced`; with identical ISAAC states, an enabled zero-opacity final gate shifts the sequence of recurrent selections in a two-sample test at a pinned upstream revision. Includes source trail and a macOS reproduction runner.

@@ -7,6 +7,8 @@
 
 ## Unreleased — 2026-11-26
 
+- Added [A finite threshold leaves a bounded QMUPL Born-weight error](artifacts/qmupl-finite-threshold-born-bound/README.md), a source-pinned derivation of the exact two-branch QMUPL first-exit probability and a uniform finite-threshold Born-weight bound. Independent AI review verified the stochastic calculation and corrected the paper attribution and open-interval supremum wording before release. The result does not establish a general Born rule or fixed-duration physical outcome; no human specialist review, experiment, novelty, priority, tag or licence is claimed.
+
 - Added [A printed unitary-baseline mismatch in a CSL interference comparison](artifacts/csl-interference-unitary-baseline/README.md), a version-pinned source review and bounded derivation. It flags the printed Eq. (7)/(15) mismatch and proves the source-defined CSL factor lies between `exp(−A)` and `1` for finite nonzero separation, tending to `exp(−A)` at large separation. An independent AI challenge checked these claims and limits. No author correction, experimental sensitivity, general measurement-problem solution, novelty, priority, human specialist review, peer review, tag or licence is claimed.
 
 - Corrected the CSL artifact's chronology table: its first public appearance is the 26 November 2026 commit `7bf14d17a5a9c406416d633c1ee29c77b2f9c1e2`. The date records repository history only and does not establish priority.
