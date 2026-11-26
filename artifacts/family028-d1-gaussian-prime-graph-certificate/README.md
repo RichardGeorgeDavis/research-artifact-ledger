@@ -2,7 +2,7 @@
 
 Status: `bounded derivation`, `reproduced`, `independently checked`
 
-Version: `0.1.0`
+Version: `0.1.1`
 
 Last updated: `2026-11-26`
 
@@ -27,20 +27,21 @@ The accompanying finite periodic certificate has been reproduced by the portable
 | Source or input | Version/date | Role in this artifact | Relevant claim or section | Access or rights notes |
 |---|---|---|---|---|
 | OpenAI, *Bounded-Step Walks on Gaussian Primes*, [pinned manuscript](https://github.com/openai/math/blob/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/preprints/Bounded-Step-Walks-on-Gaussian-Primes-September-26-2026/build/main.tex) | Manuscript dated 2026-09-26; repository commit `fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb` | Supplies context for the broader bounded-step theorem on the classical Gaussian moat problem | Context only; this artifact proves only the elementary fixed case D=1 | Public source; no manuscript text is reproduced |
+| Ilan Vardi, “Prime Percolation,” *Experimental Mathematics* 7 (1998), [DOI 10.1080/10586458.1998.10504373](https://doi.org/10.1080/10586458.1998.10504373); [author-linked original PostScript](https://www.lix.polytechnique.fr/Labo/Ilan.Vardi/prime_percolation.ps) | 1998; §7, printed p. 285 | Reports largest component 580 for Gaussian integers coprime to 130 with diagonal steps of length √2 | Prior source for the same infinite periodic graph as the D=1 sieve graph, under the affine isomorphism below; not a Gaussian-prime component count | Public source; the original PostScript locator was checked; no text is reproduced |
 | D=1 certificate and its verification record | Private result record dated 2026-10-15; certificate SHA-256 `ea92b6b17ea3989f3e2482e126c7e4da043c5678a18d11a25ded3409e4d0bede` | Finite periodic quotient certificate and restoration-bound calculations | Separate certificate demonstration described above | The JSON is a project-generated finite certificate; no private paths or notes are included |
 | Gaussian-integer parity, units and norm argument | Self-contained derivation below | Exact component classification | Exact maximum 3 | Elementary derivation; no third-party text reproduced |
 
 ## Authorship, chronology and prior work
 
-The Gaussian moat problem is classical; the cited manuscript supplies the broader theorem context used here. This artifact records a fixed-instance derivation and certificate for D=1; it does not claim to originate the broader problem or theorem.
+The Gaussian moat problem is classical; the cited manuscript supplies the broader theorem context used here. Vardi's 1998 paper reports the 580 largest-component count for the periodic coprimality graph with step length √2. The map `F(z)=(1+i)z+65` sends the D=1 sieve graph to that infinite graph: it maps the set coprime to the selected Gaussian factors over 5 and 13 bijectively onto Gaussian integers coprime to 130, and sends unit steps to diagonal steps of length √2. It sends period lattice `65 Z[i]` to `65(1+i) Z[i]`, not to `130 Z[i]`. Independent review enumerated both quotients and found maximum 580, with 2,304 vertices/243 components modulo 65 and 4,608 vertices/486 components modulo 130, and no nonzero cycle displacement in either. Thus 580 is a reproduced known periodic-graph result, not a new mathematical finding. This artifact records a portable certificate, checker and explicit restoration arithmetic as a worked example; no novelty or priority claim is made.
 
 | Event | Date/time and zone | Evidence and immutable identifier | What this date establishes |
 |---|---|---|---|
 | First retained private record of the D=1 certificate | 2026-10-15; local record date | Retained research record and the certificate hash listed above | The date of that retained record only; not first conception or priority |
 | Cited manuscript's stated date and pinned snapshot | Manuscript dated 2026-09-26; repository commit `fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb` | Pinned OpenAI/math manuscript | The manuscript's stated date and the cited source version; not an exhaustive priority search |
-| First public appearance of this artifact | To be recorded by the public commit | Repository history | Public repository chronology only |
+| First public appearance of this artifact | 2026-11-26; public commit `918dfc400a73a0e9aea2c4314baba8d3bdd74320` | Repository history | Public repository chronology only |
 
-The cited manuscript is the closest inspected prior work and supplies the broader theorem context. Its introduction attributes the classical question to earlier work and reports finite periodic obstructions for step bounds `√2` and `2`, plus work on periodic coprimality graphs. Those cited historical papers were not independently inspected here. No exhaustive search for earlier treatments of the elementary D=1 graph was performed. No novelty, originality or priority claim is made.
+The cited manuscript supplies the broader theorem context. Vardi's §7 is direct prior work for the same infinite 580-vertex periodic coprimality graph under the map above. This does not make 580 an exact maximum for the Gaussian-prime graph; the parity proof below gives that distinct fixed-case result. The cited manuscript's historical references beyond Vardi were not independently inspected here. No exhaustive search for earlier treatments of the elementary D=1 prime graph or the certificate implementation was performed. No novelty, originality or priority claim is made.
 
 ## Method and reproduction
 
@@ -74,14 +75,15 @@ This is a fixed D=1 result. It establishes no case for D>1, no universal finite-
 
 ## Independent review
 
-Reviewer and date: Independent AI mathematical review, 2026-10-15; a second independent AI package review, 2026-11-26. Requested settings were `gpt-6-astra / high` and `gpt-6.1-sol / high`, respectively; runtime telemetry is unavailable.
+Reviewer and date: Independent AI mathematical review, 2026-10-15; an independent AI package review, 2026-11-26; and an independent public-source/map review, 2026-11-26. Requested settings were `gpt-6-astra / high`, `gpt-6.1-sol / high` and `gpt-6.1-sol / high`, respectively; runtime telemetry is unavailable.
 
-Scope of review: D=1 parity classification, Gaussian-prime neighbour cases, certificate-derived restoration refinement and exact component maximum.
+Scope of review: D=1 parity classification, Gaussian-prime neighbour cases, certificate-derived restoration refinement and exact component maximum; plus the Vardi 580 source locator, affine graph equivalence, quotient-lattice distinction and independent finite censuses.
 
-Findings and unresolved points: The reviews checked the exact parity classification, independently reconstructed the finite certificate using a different residue condition, confirmed the component counts and restoration arithmetic, and reviewed the final exceptional-set explanation. The first package review identified that `assert` checks could be disabled by Python optimisation; the checker now uses explicit runtime checks, and the second review rejected seven corrupted certificates under `python -O`. No human specialist review, source-theorem audit, formalisation, novelty search or D>1 result is claimed.
+Findings and unresolved points: The reviews checked the exact parity classification, independently reconstructed the finite certificate using a different residue condition, confirmed the component counts and restoration arithmetic, and reviewed the final exceptional-set explanation. The first package review identified that `assert` checks could be disabled by Python optimisation; the checker now uses explicit runtime checks, and the second review rejected seven corrupted certificates under `python -O`. The third review checked the original PostScript and corrected the 580 locator to printed p. 285 (the earlier challenge packet said p. 286); it established the affine equivalence, noted that the mapped period lattice is `65(1+i)Z[i]` rather than `130Z[i]`, and independently found 580 as the maximum in both finite quotients with zero winding. Thus 580 is known prior work for the equivalent periodic graph. The independent review did not audit the shipped checker or certificate encoding. No human specialist review, source-theorem audit, formalisation, exhaustive novelty search or D>1 result is claimed.
 
 ## Change history
 
 | Version/date | Change | Reason and evidence |
 |---|---|---|
 | 0.1.0 / 2026-11-26 | Initial bounded artifact | Private D=1 certificate, restoration derivation and independent parity review; no novelty or priority claim |
+| 0.1.1 / 2026-11-26 | Added source-qualified Vardi antecedent and exact affine/period-lattice crosswalk for the 580 periodic maximum; corrected public-appearance chronology | Independent check of Vardi's original PostScript and both residue quotients; distinguishes the known periodic result from the exact Gaussian-prime maximum 3; no priority claim |
