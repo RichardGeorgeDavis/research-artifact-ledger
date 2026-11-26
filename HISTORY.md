@@ -1,3 +1,8 @@
+## 0.1.1 — 2026-11-26
+
+- Added publisher-hosted PDF corroboration for the wire-medium vector/sign comparison. The inspected printed pages match the deposited journal-formatted copy.
+- The version-specific substitution and its evidence limits are unchanged.
+
 # Release and addition history
 
 ## Unreleased — 2026-11-26

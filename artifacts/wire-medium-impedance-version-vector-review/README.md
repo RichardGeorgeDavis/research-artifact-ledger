@@ -2,7 +2,7 @@
 
 Status: `source review`, `bounded derivation`, `independently checked` (AI)
 
-Version: `0.1.0`
+Version: `0.1.1`
 
 Last updated: `2026-11-26`
 
@@ -27,6 +27,7 @@ This is a version-pinned source review plus an independently checked symbolic su
 | Source or input | Version/date | Role in this artifact | Relevant claim or section | Access or rights notes |
 |---|---|---|---|---|
 | Mário G. Silveirinha, Carlos A. Fernandes and Jorge R. Costa, “Additional Boundary Condition for a Wire Medium Connected to a Metallic Surface,” [arXiv:0711.4515v1](https://arxiv.org/abs/0711.4515v1), [PDF](https://arxiv.org/pdf/0711.4515v1) | Submitted 2007-11-28; pinned v1 | Author manuscript source | Physical PDF pp. 9–13 and 18; Eqs. (11), (14), (15b), (17a), (19b), (22), and Fig. 2 | Source is linked, not redistributed. |
+| IOP Publishing, [publisher-hosted article PDF](https://iopscience.iop.org/article/10.1088/1367-2630/10/5/053011/pdf) | Retrieved 2026-11-26 | Publisher-copy corroboration | Printed pp. 6–9 and 12; Eqs. (11), (14), (15b), (17a), (19b), (22), and Fig. 2 | Downloaded PDF inspected directly and compared page-by-page with the corresponding ISCTE deposit pages. Source linked, not redistributed. The publisher PDF includes cover matter and differs bytewise from the repository copy. |
 | ISCTE repository record for the same article, [metadata](https://repositorio.iscte-iul.pt/entities/publication/0d0c5218-58b7-44b4-8029-e234171b7348/full) and [deposited journal-formatted PDF](https://repositorio.iscte-iul.pt/bitstreams/073a66a6-7823-416c-a836-664e581c2d7b/download) | Journal article identified as *New Journal of Physics* 10 (2008) 053011, DOI [10.1088/1367-2630/10/5/053011](https://doi.org/10.1088/1367-2630/10/5/053011) | Version comparison | Printed journal pp. 6–9 and 12; Eqs. (11), (14), (15b), (17a), (19b), (22), and Fig. 2 | The repository PDF is journal-formatted and identifies the published article; Version-of-Record status was not established in this review. The file is not publisher-hosted. Source is linked, not redistributed. |
 
 ## Authorship, chronology and prior work
@@ -37,7 +38,7 @@ The 2008 article is the primary work for the wire-medium model and equations dis
 
 ## Method and reproduction
 
-Both PDFs were downloaded and visually inspected as rendered images, with text extraction used only as a locator. ArXiv v1 PDF SHA-256: `185c27d853747de8dba751617055f2edea578c5fc0393043fb0b520944b7197c`. ISCTE-deposited journal-formatted PDF SHA-256: `7ad6cfb468daf84c2e819c3067b28b23c0822e1e3ff5b2773289db6b82387d17`.
+The arXiv and ISCTE PDFs were visually inspected as rendered images, with text extraction used only as a locator. The publisher-hosted PDF was additionally retrieved and visually inspected. Its printed pp. 6–9 and 12 match the corresponding ISCTE pages in rendered pixels. Publisher-hosted PDF SHA-256: `139262bc1e93a08dc2124bb280ab44fc73893e8c3605e72299ffafc7df28f73f`. Its bytes differ from the ISCTE deposit. ArXiv v1 PDF SHA-256: `185c27d853747de8dba751617055f2edea578c5fc0393043fb0b520944b7197c`. ISCTE-deposited journal-formatted PDF SHA-256: `7ad6cfb468daf84c2e819c3067b28b23c0822e1e3ff5b2773289db6b82387d17`.
 
 For the vector comparison, Eq. (11) on arXiv physical p. 9 gives \(\hat u_\alpha=(-\sin\alpha,0,\cos\alpha)\) and \(\hat u_p=(+\cos\alpha,0,\sin\alpha)\), whose dot product is zero. Journal physical p. 7 gives the same \(\hat u_\alpha\) but \(\hat u_p=(-\cos\alpha,0,\sin\alpha)\), whose dot product with \(\hat u_\alpha\) is \(\sin(2\alpha)\); the vectors coincide at \(\alpha=45^\circ\). Journal Fig. 2 on physical p. 6 depicts \(\hat u_p\) toward positive x, while Eq. (11) gives it a negative x-component. No coordinate change resolving these differences is declared in the inspected passages.
 
@@ -55,7 +56,7 @@ The inspected arXiv and journal-formatted copies share the Eq. (22) component la
 
 ## Limitations and unresolved issues
 
-The repository copy is not publisher-hosted, and its Version-of-Record status was not established in this review. No author intent, correction, erratum, publisher action, physical consequence, numerical consequence, implementation error, novelty, priority or peer-review outcome is established. A common orthogonal coordinate change preserves dot products and therefore cannot alone reconcile the displayed orthogonality difference; no nearby declared coordinate transformation was found. The sign calculation substitutes the printed vector and fields and applies the printed PEC condition; it is not a full electromagnetic consistency proof. No numerical solve, source-figure digitisation, full-wave reproduction, experiment or device assessment was performed. The Ledger does not assign an open reuse licence, and none is assigned by this note.
+The ISCTE repository copy is not publisher-hosted. The publisher-hosted PDF was directly inspected in this update. No author intent, correction, erratum, publisher action, physical consequence, numerical consequence, implementation error, novelty, priority or peer-review outcome is established. A common orthogonal coordinate change preserves dot products and therefore cannot alone reconcile the displayed orthogonality difference; no nearby declared coordinate transformation was found. The sign calculation substitutes the printed vector and fields and applies the printed PEC condition; it is not a full electromagnetic consistency proof. No numerical solve, source-figure digitisation, full-wave reproduction, experiment or device assessment was performed. The Ledger does not assign an open reuse licence, and none is assigned by this note.
 
 ## Independent review
 
@@ -69,4 +70,5 @@ Findings and unresolved points: The packet's version-specific vectors, dot produ
 
 | Version/date | Change | Reason and evidence |
 |---|---|---|
+| 0.1.1 / 2026-11-26 | Added direct publisher-hosted PDF corroboration | Printed pp. 6–9 and 12 visually match the corresponding ISCTE deposit pages; no change to the bounded derivation or its limitations. |
 | 0.1.0 / 2026-11-26 | Initial source-version comparison and symbolic substitution | Pinned arXiv v1 and ISCTE-deposited journal-formatted PDF; rendered-page check and independent AI source/arithmetic challenge. |
