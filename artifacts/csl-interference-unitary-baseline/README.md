@@ -2,7 +2,7 @@
 
 Status: `source review`, `bounded derivation`, `independently checked` (AI)
 
-Version: `0.1.0`
+Version: `0.1.1`
 
 Last updated: `2026-11-26`
 
@@ -44,7 +44,7 @@ The cited 2017 paper is the primary source for the expressions and model conside
 |---|---|---|---|
 | Source version checked | 2017-05-31 | arXiv version record for v2 | Identity/date of the inspected source version |
 | Private source review and independent challenge | 2026-10-25 | Pinned-source comparison and challenge record | Date and scope of this bounded review, not priority |
-| First public appearance of this artifact | To be assigned by public commit | Repository history | Public chronology only, not first conception or priority |
+| First public appearance of this artifact | 2026-11-26 | Ledger commit [`7bf14d17a5a9c406416d633c1ee29c77b2f9c1e2`](https://github.com/RichardGeorgeDavis/research-artifact-ledger/commit/7bf14d17a5a9c406416d633c1ee29c77b2f9c1e2), which added this file | Public chronology only, not first conception or priority |
 
 ## Method and reproduction
 
@@ -80,4 +80,5 @@ Findings: The reviewer found the equation mismatch and verified the stated bound
 
 | Version/date | Change | Reason and evidence |
 |---|---|---|
+| 0.1.1 / 2026-11-26 | Replaced the pending first-public-appearance placeholder with the actual initial commit | Public Git history identifies commit `7bf14d17a5a9c406416d633c1ee29c77b2f9c1e2` as the commit that first added this file; chronology is not priority evidence |
 | 0.1.0 / 2026-11-26 | Initial bounded source comparison and derivation | Pinned arXiv v2 visual readback and independent public-source challenge |

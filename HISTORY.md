@@ -9,6 +9,8 @@
 
 - Added [A printed unitary-baseline mismatch in a CSL interference comparison](artifacts/csl-interference-unitary-baseline/README.md), a version-pinned source review and bounded derivation. It flags the printed Eq. (7)/(15) mismatch and proves the source-defined CSL factor lies between `exp(−A)` and `1` for finite nonzero separation, tending to `exp(−A)` at large separation. An independent AI challenge checked these claims and limits. No author correction, experimental sensitivity, general measurement-problem solution, novelty, priority, human specialist review, peer review, tag or licence is claimed.
 
+- Corrected the CSL artifact's chronology table: its first public appearance is the 26 November 2026 commit `7bf14d17a5a9c406416d633c1ee29c77b2f9c1e2`. The date records repository history only and does not establish priority.
+
 - Added [A version-specific vector inconsistency in a wire-medium impedance derivation](artifacts/wire-medium-impedance-version-vector-review/README.md), a source review with a bounded symbolic substitution independently checked by AI. It compares arXiv v1 with an ISCTE-deposited journal-formatted copy: their printed `u_p` x-components differ, the journal figure points opposite to its Eq. (11), and literal dense-TEM substitution yields opposite signs for the derived `-E_x/H_y`; both Eq. (22)s label `-E_y/H_x` despite the declared TM field components. No intended correction, Version-of-Record status, physical consequence, novelty, priority, human specialist review, peer review, tag or licence is claimed.
 
 ## Unreleased — 2026-11-20
