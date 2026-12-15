@@ -5,6 +5,10 @@
 
 # Release and addition history
 
+## Unreleased — 2026-12-15, RGD.cx companion
+
+- Linked the [RGD.cx companion article](https://rgd.cx/articles/a-stronger-baseline-changes-a-synthetic-syndrome-comparison) from the synthetic syndrome comparator. The article explains the existing comparison. No data, method, score, version or licence changed.
+
 ## Unreleased — 2026-12-15, verification correction and prime comparison
 
 - Corrected the [synthetic syndrome comparator](artifacts/synthetic-syndrome-model-comparator/README.md) verifier to reject failed checks under Python optimisation and emit completion only after validation. Version 0.1.1 leaves the data and results unchanged.

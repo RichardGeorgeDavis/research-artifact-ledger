@@ -28,6 +28,8 @@ With Python 3.10 or later, from this directory run `python3 verify.py`. Only the
 
 The original observations were generated for this synthetic comparison. No external dataset or third-party code is included. The checker was independently written against the frozen record and adapted to this standalone package. Four weak-identification fits have exact likelihood ties across all 101 values of g at e=.5. They give the same forecast, and the first grid value is retained. The fitted mean g therefore depends on this tie convention and does not establish parameter identification. The independent check did not regenerate the random stream or establish empirical utility. No general superiority, physical mechanism, novelty, priority or peer review is claimed. A human specialist has not reviewed this artifact. No licence is assigned.
 
+For a reader-facing explanation of the synthetic comparison, see [A Stronger Baseline Changes a Synthetic Syndrome Comparison](https://rgd.cx/articles/a-stronger-baseline-changes-a-synthetic-syndrome-comparison) on RGD.cx.
+
 ## Change history
 
 | Version | Change |
