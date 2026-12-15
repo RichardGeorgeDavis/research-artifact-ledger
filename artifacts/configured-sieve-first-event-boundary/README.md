@@ -31,6 +31,8 @@ For j=0,1, condition on A₂. At q=11, candidate 2 is protected and candidate j 
 
 The union bound yields F₂≥S₂(1−2R). For log p>100 this gives F₂/S₂>730007/800000, which exceeds 909909/1000000 by 10399/4000000. Since F₀=S₀, the first conclusion follows. For log p>220 the lower bound is 153637/160000>24/25. Every competing Fⱼ≤Sⱼ, so candidate 2 uniquely wins among the eight.
 
+The strict margins between the bounds, after division by S₂, are 10399/4000000 for the comparison with candidate 0 at log p>100 and 37/160000 for the largest competing upper bound at log p>220. These are margins between inequalities, not measured probability differences. The selector uses shared forbidden draws across candidates and excludes the no-survivor outcome from its maximum.
+
 ## Certified examples
 
 The origins 519·2^145+1 and 2013·2^320+1 are both 199 modulo 210. Their logarithms exceed 100 and 220 respectively, using log 2>56/81>11/16. The first two terms of the positive series 2(1/3+1/81+⋯) for log 2 give the stated lower bound. Both have a base-7 Proth certificate. For N=k·2^m+1 with positive odd k<2^m, the congruence 7^((N−1)/2)=−1 modulo N forces every prime divisor ℓ to satisfy 2^m dividing ℓ−1. Thus ℓ≥2^m+1>√N, proving N prime. The first example certifies F₂>F₀ and the second certifies the unique candidate maximum. Neither example is claimed minimal.

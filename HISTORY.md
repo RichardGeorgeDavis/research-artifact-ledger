@@ -5,6 +5,10 @@
 
 # Release and addition history
 
+## Unreleased — 2026-12-15, configured sieve bound clarification
+
+- Clarified the two normalised inequality margins and the shared-draw and no-survivor conventions in the [configured sieve record](artifacts/configured-sieve-first-event-boundary/README.md). The theorem, certificates and verifier are unchanged.
+
 ## Unreleased — 2026-12-15, configured sieve boundary
 
 - Added [A protected residue changes the first-event ranking](artifacts/configured-sieve-first-event-boundary/README.md), a bounded mathematical comparison for the origin-conditioned eight-candidate law with exact Proth certificates. The finite census remains a separate descriptive result. No actual-prime prediction or priority claim follows.
