@@ -5,6 +5,10 @@
 
 # Release and addition history
 
+## Unreleased — 2026-12-15, configured sieve boundary
+
+- Added [A protected residue changes the first-event ranking](artifacts/configured-sieve-first-event-boundary/README.md), a bounded mathematical comparison for the origin-conditioned eight-candidate law with exact Proth certificates. The finite census remains a separate descriptive result. No actual-prime prediction or priority claim follows.
+
 ## Unreleased — 2026-12-15, verification clarifications
 
 - Clarified the at-most-two query padding argument and transcript conditioning in the [robust-policy example](artifacts/two-query-robust-policy/README.md).
