@@ -5,6 +5,11 @@
 
 # Release and addition history
 
+## Unreleased — 2026-12-15, verification clarifications
+
+- Clarified the at-most-two query padding argument and transcript conditioning in the [robust-policy example](artifacts/two-query-robust-policy/README.md).
+- Made the marginal-entropy argument and verifier coverage explicit in the [conditional coding example](artifacts/conditional-diagnosis-prefix-coding/README.md). Neither change alters the results or claims.
+
 ## Unreleased — 2026-12-15, conditional diagnosis coding
 
 - Added [Conditional diagnosis preserves alerts with a shorter prefix code](artifacts/conditional-diagnosis-prefix-coding/README.md), including an expected-length proof and a delayed-block example. No empirical benefit or general full-cost optimum is claimed.

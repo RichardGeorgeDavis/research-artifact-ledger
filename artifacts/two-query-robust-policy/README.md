@@ -1,6 +1,6 @@
 # Two stable queries beat a specified nominal policy under nuisance
 
-- **Version** 0.1.0
+- **Version** 0.1.1
 - **Status** bounded derivation and exact finite enumeration
 - **Author** Richard George Davis
 - **AI assistance** AI assisted the enumeration and preparation. No human specialist review is claimed.
@@ -21,7 +21,7 @@ At nuisance 1 an A query carries no information about either bit. Each coordinat
 
 ## Reproduction
 
-Run `python3 verify.py` with Python 3.10 or later. The standard-library verifier uses exact rational arithmetic. It enumerates all 36 deterministic two-query trees, allowing the second query to depend on the first answer. For each tree it calculates the best terminal bitwise decoder at nuisance 1 and compares the full table with [expected.json](expected.json). It checks the nominal and stable policy risks at both nuisance states. Randomisation cannot lower the minimum of the nuisance-1 risk below the minimum over deterministic trees. The analytic argument supplies the matching upper bound.
+Run `python3 verify.py` with Python 3.10 or later. The standard-library verifier uses exact rational arithmetic. It enumerates all 36 deterministic two-query trees, allowing the second query to depend on the first answer. For each tree it calculates the best terminal bitwise decoder at nuisance 1 and compares the full table with [expected.json](expected.json). It checks the nominal and stable policy risks at both nuisance states. Randomisation cannot lower the minimum of the nuisance-1 risk below the minimum over deterministic trees. The verifier enumerates exactly two queries. A policy that stops earlier can be padded with an unused query and ignore its answer, so the lower bound also covers the at-most-two budget. Given a deterministic policy, the transcript determines the selected queries and adds no information beyond the recorded answers. The direct BU/BV policy supplies the matching upper bound.
 
 ## Context and limits
 

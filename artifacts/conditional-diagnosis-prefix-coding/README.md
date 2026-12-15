@@ -1,6 +1,6 @@
 # Conditional diagnosis preserves alerts with a shorter prefix code
 
-- **Version** 0.1.0
+- **Version** 0.1.1
 - **Status** bounded derivation and exact synthetic enumeration
 - **Author** Richard George Davis
 - **AI assistance** AI assisted the derivation and verification. An AI source challenge checked the expected-length proof and delayed-block bound. No human specialist review is claimed.
@@ -17,12 +17,12 @@ The raw gated policy sends Z and, on an alert, both received bits. The condition
 
 ## Delayed output
 
-For p in (0,1/2), the marginal entropy is H=h2(p)+p and the per-use excess is delta=1−h2(p)>0. Assign block lengths ceil(−log2 Q(y^n)) using the product design law Q over the three outputs. Kraft's inequality gives a prefix code. When each use has the stated marginal, its expected length is below nH+1 even without independence. Any integer n>1/delta therefore beats the per-use expected payload. The decoder receives the ordered outputs after the block, so immediate alert timing is lost.
+For p in (0,1/2), the marginal entropy is H=h2(p)+p and the per-use excess is delta=1−h2(p)>0. Assign block lengths ceil(−log2 Q(y^n)) using the product design law Q over the three outputs. Kraft's inequality gives a prefix code. For any joint law P with the stated marginals, E_P[−log₂ Q(Yⁿ)] = nH by linearity of expectation. The ceiling adds less than one bit, so the expected length is below nH+1 even without independence. Any integer n>1/delta therefore beats the per-use expected payload. The decoder receives the ordered outputs after the block, so immediate alert timing is lost.
 
 For epsilon=0.1, p=0.18 and H≈0.86007705. The general four-use bound is below 1.11007705 bits per use. Under independent uses, the supplied canonical Shannon-length code has exact expected rate 26/25=1.04 bits per use, compared with 1.18 for the immediate code. At p=1/2 the construction uses 1.5 bits per use, optimal for independent outputs. No matching lower bound is asserted for unspecified temporal dependence.
 
 ## Reproduction and limits
 
-Run `python3 verify.py` with Python 3.10 or later. The standard-library verifier enumerates flip outcomes, constructs and checks all 81 four-use codewords at positive test probabilities, and checks exact rational results against [expected.json](expected.json). The analytic argument gives the general bound. The sample block rate assumes independent uses. The script checks the construction, not a physical communication system.
+Run `python3 verify.py` with Python 3.10 or later. The standard-library verifier enumerates flip outcomes, constructs and checks all 81 four-use codewords at positive test probabilities, and checks exact rational results against [expected.json](expected.json). The verifier checks the weaker n(1+p)+1 bound for the independent sample; the analytic argument gives the general nH+1 marginal bound. The sample block rate assumes independent uses. The script checks the construction, not a physical communication system.
 
 [Shannon, A Mathematical Theory of Communication](https://doi.org/10.1002/j.1538-7305.1948.tb01338.x) supplies the established source-coding context. This is a bounded application of lossless coding. Framing, padding, buffering, incomplete blocks, latency, errors, energy and implementation cost are excluded. No empirical receiver benefit, unrestricted coding optimum, novelty or priority is claimed.
