@@ -1,0 +1,303 @@
+{
+  "scope": "two-bit fair-prior model, independent noises, mean bit error, budget 2",
+  "deterministic_adaptive_query_trees": 36,
+  "theta_1_optimal_decoding_minimum": "1/4",
+  "nominal_direct_risks_theta_0_1": [
+    "0",
+    "1/2"
+  ],
+  "stable_direct_risks_theta_0_1": [
+    "1/4",
+    "1/4"
+  ],
+  "theta_1_tree_risks": [
+    {
+      "first": "AU",
+      "second_by_first_output": [
+        "AV",
+        "AV"
+      ],
+      "risk": "1/2"
+    },
+    {
+      "first": "AU",
+      "second_by_first_output": [
+        "AV",
+        "BU"
+      ],
+      "risk": "7/16"
+    },
+    {
+      "first": "AU",
+      "second_by_first_output": [
+        "AV",
+        "BV"
+      ],
+      "risk": "7/16"
+    },
+    {
+      "first": "AU",
+      "second_by_first_output": [
+        "BU",
+        "AV"
+      ],
+      "risk": "7/16"
+    },
+    {
+      "first": "AU",
+      "second_by_first_output": [
+        "BU",
+        "BU"
+      ],
+      "risk": "3/8"
+    },
+    {
+      "first": "AU",
+      "second_by_first_output": [
+        "BU",
+        "BV"
+      ],
+      "risk": "3/8"
+    },
+    {
+      "first": "AU",
+      "second_by_first_output": [
+        "BV",
+        "AV"
+      ],
+      "risk": "7/16"
+    },
+    {
+      "first": "AU",
+      "second_by_first_output": [
+        "BV",
+        "BU"
+      ],
+      "risk": "3/8"
+    },
+    {
+      "first": "AU",
+      "second_by_first_output": [
+        "BV",
+        "BV"
+      ],
+      "risk": "3/8"
+    },
+    {
+      "first": "AV",
+      "second_by_first_output": [
+        "AU",
+        "AU"
+      ],
+      "risk": "1/2"
+    },
+    {
+      "first": "AV",
+      "second_by_first_output": [
+        "AU",
+        "BU"
+      ],
+      "risk": "7/16"
+    },
+    {
+      "first": "AV",
+      "second_by_first_output": [
+        "AU",
+        "BV"
+      ],
+      "risk": "7/16"
+    },
+    {
+      "first": "AV",
+      "second_by_first_output": [
+        "BU",
+        "AU"
+      ],
+      "risk": "7/16"
+    },
+    {
+      "first": "AV",
+      "second_by_first_output": [
+        "BU",
+        "BU"
+      ],
+      "risk": "3/8"
+    },
+    {
+      "first": "AV",
+      "second_by_first_output": [
+        "BU",
+        "BV"
+      ],
+      "risk": "3/8"
+    },
+    {
+      "first": "AV",
+      "second_by_first_output": [
+        "BV",
+        "AU"
+      ],
+      "risk": "7/16"
+    },
+    {
+      "first": "AV",
+      "second_by_first_output": [
+        "BV",
+        "BU"
+      ],
+      "risk": "3/8"
+    },
+    {
+      "first": "AV",
+      "second_by_first_output": [
+        "BV",
+        "BV"
+      ],
+      "risk": "3/8"
+    },
+    {
+      "first": "BU",
+      "second_by_first_output": [
+        "AU",
+        "AU"
+      ],
+      "risk": "3/8"
+    },
+    {
+      "first": "BU",
+      "second_by_first_output": [
+        "AU",
+        "AV"
+      ],
+      "risk": "3/8"
+    },
+    {
+      "first": "BU",
+      "second_by_first_output": [
+        "AU",
+        "BV"
+      ],
+      "risk": "5/16"
+    },
+    {
+      "first": "BU",
+      "second_by_first_output": [
+        "AV",
+        "AU"
+      ],
+      "risk": "3/8"
+    },
+    {
+      "first": "BU",
+      "second_by_first_output": [
+        "AV",
+        "AV"
+      ],
+      "risk": "3/8"
+    },
+    {
+      "first": "BU",
+      "second_by_first_output": [
+        "AV",
+        "BV"
+      ],
+      "risk": "5/16"
+    },
+    {
+      "first": "BU",
+      "second_by_first_output": [
+        "BV",
+        "AU"
+      ],
+      "risk": "5/16"
+    },
+    {
+      "first": "BU",
+      "second_by_first_output": [
+        "BV",
+        "AV"
+      ],
+      "risk": "5/16"
+    },
+    {
+      "first": "BU",
+      "second_by_first_output": [
+        "BV",
+        "BV"
+      ],
+      "risk": "1/4"
+    },
+    {
+      "first": "BV",
+      "second_by_first_output": [
+        "AU",
+        "AU"
+      ],
+      "risk": "3/8"
+    },
+    {
+      "first": "BV",
+      "second_by_first_output": [
+        "AU",
+        "AV"
+      ],
+      "risk": "3/8"
+    },
+    {
+      "first": "BV",
+      "second_by_first_output": [
+        "AU",
+        "BU"
+      ],
+      "risk": "5/16"
+    },
+    {
+      "first": "BV",
+      "second_by_first_output": [
+        "AV",
+        "AU"
+      ],
+      "risk": "3/8"
+    },
+    {
+      "first": "BV",
+      "second_by_first_output": [
+        "AV",
+        "AV"
+      ],
+      "risk": "3/8"
+    },
+    {
+      "first": "BV",
+      "second_by_first_output": [
+        "AV",
+        "BU"
+      ],
+      "risk": "5/16"
+    },
+    {
+      "first": "BV",
+      "second_by_first_output": [
+        "BU",
+        "AU"
+      ],
+      "risk": "5/16"
+    },
+    {
+      "first": "BV",
+      "second_by_first_output": [
+        "BU",
+        "AV"
+      ],
+      "risk": "5/16"
+    },
+    {
+      "first": "BV",
+      "second_by_first_output": [
+        "BU",
+        "BU"
+      ],
+      "risk": "1/4"
+    }
+  ]
+}

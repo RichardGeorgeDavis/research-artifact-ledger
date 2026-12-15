@@ -5,6 +5,10 @@
 
 # Release and addition history
 
+## Unreleased — 2026-12-15, robust query policy
+
+- Added [Two stable queries beat a specified nominal policy under nuisance](artifacts/two-query-robust-policy/README.md), an exact finite minimax example with a reproducible adaptive-tree enumeration. No real-world efficacy or novelty claim.
+
 ## Unreleased — 2026-12-15, prime-spectrum reader handoff
 
 - Linked the [frozen prime-gap comparison](artifacts/prime-gap-spectrum-frozen-comparison/README.md) to its pinned RGD.cx article source. This editorial link leaves the frozen selections, scoring and evidence status unchanged.
