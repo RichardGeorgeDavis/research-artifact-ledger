@@ -1,0 +1,34 @@
+{
+  "status": "COMPLETE",
+  "cases": [
+    {
+      "epsilon": "0",
+      "p": "0",
+      "raw": "1",
+      "conditional": "1",
+      "miss_probability": "0"
+    },
+    {
+      "epsilon": "1/10",
+      "p": "9/50",
+      "raw": "34/25",
+      "conditional": "59/50",
+      "miss_probability": "1/100",
+      "block_length": 4,
+      "blocks": 81,
+      "exact_iid_block_rate": "26/25",
+      "iid_block_rate_float": 1.04
+    },
+    {
+      "epsilon": "1/2",
+      "p": "1/2",
+      "raw": "2",
+      "conditional": "3/2",
+      "miss_probability": "1/4",
+      "block_length": 4,
+      "blocks": 81,
+      "exact_iid_block_rate": "3/2",
+      "iid_block_rate_float": 1.5
+    }
+  ]
+}

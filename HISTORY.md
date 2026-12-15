@@ -5,6 +5,10 @@
 
 # Release and addition history
 
+## Unreleased — 2026-12-15, conditional diagnosis coding
+
+- Added [Conditional diagnosis preserves alerts with a shorter prefix code](artifacts/conditional-diagnosis-prefix-coding/README.md), including an expected-length proof and a delayed-block example. No empirical benefit or general full-cost optimum is claimed.
+
 ## Unreleased — 2026-12-15, robust query policy
 
 - Added [Two stable queries beat a specified nominal policy under nuisance](artifacts/two-query-robust-policy/README.md), an exact finite minimax example with a reproducible adaptive-tree enumeration. No real-world efficacy or novelty claim.

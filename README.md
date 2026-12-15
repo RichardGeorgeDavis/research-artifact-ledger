@@ -15,6 +15,8 @@ Research artifacts added later must identify their question, bounded claim, sour
 
 ## Public artifacts on main
 
+- [Conditional diagnosis preserves alerts with a shorter prefix code](artifacts/conditional-diagnosis-prefix-coding/README.md) — `0.1.0`, bounded prefix-code proof and delayed-block example. The payload comparison excludes timing and implementation costs.
+
 - [Two stable queries beat a specified nominal policy under nuisance](artifacts/two-query-robust-policy/README.md) — `0.1.0`, bounded derivation and exact enumeration. A two-bit example gives worst-case losses 1/4 and 1/2 under the declared model. No empirical or general greedy-policy claim.
 
 - [A frozen prime-gap spectrum fails its advancement rule](artifacts/prime-gap-spectrum-frozen-comparison/README.md) — `0.1.0`, frozen ranking comparison with independently replayed scoring and block intervals. The spectral model did not meet its advancement rule. No general prediction claim.
