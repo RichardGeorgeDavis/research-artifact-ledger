@@ -5,6 +5,10 @@
 
 # Release and addition history
 
+## Unreleased — 2026-12-15
+
+- Added [A stronger baseline changes a synthetic syndrome comparison](artifacts/synthetic-syndrome-model-comparator/README.md). The frozen four-regime comparison includes complete count records and a standalone verifier. Independent AI refitting checked all 4,000 grid fits and score summaries. Four weak-identification fits have forecast-equivalent parameter ties. The result is synthetic and does not establish empirical utility, general superiority, novelty or human specialist review.
+
 ## Unreleased — 2026-11-26
 
 - Updated [The exact D=1 Gaussian-prime component maximum](artifacts/family028-d1-gaussian-prime-graph-certificate/README.md) to `0.1.1` after checking Vardi's author-linked original *Prime Percolation* source. Section 7, printed p. 285, reports the 580-component maximum for the periodic graph of Gaussian integers coprime to 130 with diagonal steps of length `√2`. The artifact now records the affine equivalence to its D=1 sieve graph, the distinct period lattices and an independent census of both finite quotients. The 580 value is known prior work and is separate from the exact Gaussian-prime maximum 3. No claim is made for novelty of the certificate implementation, zero-winding check or restoration arithmetic.
