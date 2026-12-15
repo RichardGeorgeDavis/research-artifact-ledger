@@ -5,6 +5,11 @@
 
 # Release and addition history
 
+## Unreleased — 2026-12-15, verification correction and prime comparison
+
+- Corrected the [synthetic syndrome comparator](artifacts/synthetic-syndrome-model-comparator/README.md) verifier to reject failed checks under Python optimisation and emit completion only after validation. Version 0.1.1 leaves the data and results unchanged.
+- Added [A frozen prime-gap spectrum fails its advancement rule](artifacts/prime-gap-spectrum-frozen-comparison/README.md), a bounded comparison with frozen selections, independently checked prime labels, controls and paired block intervals. The model did not advance; no general predictor or novelty claim is made.
+
 ## Unreleased — 2026-12-15
 
 - Added [A stronger baseline changes a synthetic syndrome comparison](artifacts/synthetic-syndrome-model-comparator/README.md). The frozen four-regime comparison includes complete count records and a standalone verifier. Independent AI refitting checked all 4,000 grid fits and score summaries. Four weak-identification fits have forecast-equivalent parameter ties. The result is synthetic and does not establish empirical utility, general superiority, novelty or human specialist review.

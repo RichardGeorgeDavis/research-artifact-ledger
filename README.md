@@ -15,6 +15,8 @@ Research artifacts added later must identify their question, bounded claim, sour
 
 ## Public artifacts on main
 
+- [A frozen prime-gap spectrum fails its advancement rule](artifacts/prime-gap-spectrum-frozen-comparison/README.md) — `0.1.0`, frozen ranking comparison with independently replayed scoring and block intervals. The spectral model did not meet its advancement rule. No general prediction claim.
+
 - [A stronger baseline changes a synthetic syndrome comparison](artifacts/synthetic-syndrome-model-comparator/README.md) — A frozen four-regime synthetic comparison with independently refitted grid models. An unrestricted categorical fit beats the constrained mixture in the misspecified regime; no empirical or general superiority claim. `0.1.0`.
 
 - [A printed unitary-baseline mismatch in a CSL interference comparison](artifacts/csl-interference-unitary-baseline/README.md) — `source review`, `bounded derivation`, `independently checked` (AI); Eq. (7) is not Eq. (15) at `D=1` in the pinned source, and the mass-proportional CSL factor has a finite large-separation limit. No correction, experimental sensitivity, measurement-problem solution, novelty or priority claim is made.

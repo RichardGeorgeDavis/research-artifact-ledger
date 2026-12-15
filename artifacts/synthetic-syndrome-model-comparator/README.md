@@ -1,6 +1,6 @@
 # A stronger baseline changes a synthetic syndrome comparison
 
-- **Version:** 0.1.0
+- **Version:** 0.1.1
 - **Prepared:** 2026-12-15
 - **Status:** synthetic demonstration, reproduced, independently checked by AI
 - **Author:** Richard George Davis
@@ -32,4 +32,5 @@ The original observations were generated for this synthetic comparison. No exter
 
 | Version | Change |
 |---|---|
+| 0.1.1 | The verifier now rejects failed checks under Python optimisation and emits COMPLETE only after all checks. The frozen data and results are unchanged. |
 | 0.1.0 | Initial frozen synthetic comparison and independent refit. |

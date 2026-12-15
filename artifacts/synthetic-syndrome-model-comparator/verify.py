@@ -11,6 +11,11 @@ import json
 HERE = Path(__file__).resolve().parent
 RAW = HERE / "records.json"
 RESULT = HERE / "expected.json"
+def require(condition, detail=None):
+    if not condition:
+        raise ValueError(f"Frozen comparison check failed: {detail}")
+
+
 SCALE = 200
 POINTS = range(101)
 DENOMINATOR = SCALE**4
@@ -36,7 +41,7 @@ class Point:
             (SCALE - column) * a + column * b
             for a, b in zip(ordinary, reversed(ordinary))
         )
-        assert sum(weights) == DENOMINATOR
+        require(sum(weights) == DENOMINATOR)
         zero_mask = sum(1 << k for k, weight in enumerate(weights) if weight == 0)
         log_weights = tuple(log(weight) if weight else 0.0 for weight in weights)
         return cls(row, column, weights, log_weights, zero_mask)
@@ -87,7 +92,7 @@ def brier(probabilities, test):
 
 
 def check(result, expected):
-    assert isclose(result, expected, rel_tol=0, abs_tol=RESULT_TOLERANCE), (result, expected)
+    require(isclose(result, expected, rel_tol=0, abs_tol=RESULT_TOLERANCE), (result, expected))
 
 
 def disposition(point, original, train):
@@ -104,17 +109,17 @@ def main():
     raw = RAW.read_bytes()
     original = json.loads(RESULT.read_text())
     observations = json.loads(raw)
-    assert sha256(raw).hexdigest() == original["raw_records_sha256"]
+    require(sha256(raw).hexdigest() == original["raw_records_sha256"])
     methods = ("mixture", "independent", "categorical")
-    assert original["seed"] == 20261016
+    require(original["seed"] == 20261016)
     frozen_sources = {
         "mixture": Point.at(20, 4).probabilities,
         "independent": Point.at(20, 0).probabilities,
         "weak_identification": Point.at(90, 60).probabilities,
         "misspecified": (0.65, 0.10, 0.15, 0.10),
     }
-    assert set(observations) == set(frozen_sources)
-    assert [record["name"] for record in original["regimes"]] == list(frozen_sources)
+    require(set(observations) == set(frozen_sources))
+    require([record["name"] for record in original["regimes"]] == list(frozen_sources))
     summary = {"raw_records_sha256": original["raw_records_sha256"], "regimes": []}
     for record in original["regimes"]:
         regime = observations[record["name"]]
@@ -134,10 +139,10 @@ def main():
         exact_ties = dict.fromkeys(methods[:2], 0)
         rows, columns = [], []
         for train, test, mix_id, ind_id in pairs:
-            assert len(train) == len(test) == 4
-            assert min(train + test) >= 0
-            assert sum(train) == original["train_n"] == 1000
-            assert sum(test) == original["test_n"] == 1000
+            require(len(train) == len(test) == 4)
+            require(min(train + test) >= 0)
+            require(sum(train) == original["train_n"] == 1000)
+            require(sum(test) == original["test_n"] == 1000)
             train = tuple(train)
             mix, mix_tied = fit(train, "mixture")
             ind, ind_tied = fit(train, "independent")
@@ -157,7 +162,7 @@ def main():
                 squared_error = sum((p - q)**2 for p, q in zip(prediction, frozen_source))
                 source_errors[method].append(squared_error)
         total = original["repeats"]
-        assert total == len(rows) == 500
+        require(total == len(rows) == 500)
         mean_loss = {method: mean(values) for method, values in losses.items()}
         for method in methods:
             check(mean_loss[method], record["mean_test_brier"][method])
@@ -191,10 +196,11 @@ def main():
             "saved_mean_fitted_mixture_e_g": record["mean_fitted_mixture_e_g"],
             "comparisons": comparisons,
         })
-    print(json.dumps(summary, indent=2))
     for regime in summary["regimes"]:
         for model in regime["fit_agreement"].values():
-            assert model["different_fit"] == model["different_forecast_exact_tie"] == 0, regime
+            require(model["different_fit"] == model["different_forecast_exact_tie"] == 0, regime)
+    summary["status"] = "COMPLETE"
+    print(json.dumps(summary, indent=2))
 
 
 if __name__ == "__main__":
