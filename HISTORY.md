@@ -5,6 +5,10 @@
 
 # Release and addition history
 
+## Unreleased — 2026-12-15, prime-spectrum reader handoff
+
+- Linked the [frozen prime-gap comparison](artifacts/prime-gap-spectrum-frozen-comparison/README.md) to its pinned RGD.cx article source. This editorial link leaves the frozen selections, scoring and evidence status unchanged.
+
 ## Unreleased — 2026-12-15, RGD.cx companion
 
 - Linked the [RGD.cx companion article](https://rgd.cx/articles/a-stronger-baseline-changes-a-synthetic-syndrome-comparison) from the synthetic syndrome comparator. The article explains the existing comparison. No data, method, score, version or licence changed.

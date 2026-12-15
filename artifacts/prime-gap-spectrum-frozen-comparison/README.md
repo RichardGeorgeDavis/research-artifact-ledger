@@ -25,6 +25,10 @@ Run `python3 verify.py` with Python 3.10 or later. The standard-library verifier
 
 The original analysis froze model selections before scoring the separate labels. This package reproduces scoring and checks the elementary labels; it does not refit the models or independently establish the original execution chronology. The intervals depend on assumptions about local stationarity and dependence. The range was cleared against a bounded local exposure inventory, not all possible prior exposure. The result is specific to this model, candidate pool and range. It does not disprove other spectral methods, establish equivalence, or predict future primes. No novelty or priority claim is made. No licence is assigned.
 
+## Reader-facing article
+
+[A Prime-Gap Spectrum Misses Its Advancement Rule](https://rgd.cx/articles/a-prime-gap-spectrum-misses-its-advancement-rule) explains the frozen comparison and its advancement gate. The [pinned RGD.cx article source](https://github.com/RichardGeorgeDavis/rgd.cx/blob/9721e64f86d0599f5c3ad591b09f4961fbd9c6ee/data/manual-articles/a-prime-gap-spectrum-misses-its-advancement-rule.md) records the editorial version. The site source is committed; this link does not establish deployment. The article adds no new model fit, forecast or independent human review.
+
 ## Change history
 
 | Version | Change |
