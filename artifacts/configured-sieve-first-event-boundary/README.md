@@ -1,6 +1,6 @@
 # A protected residue changes the first-event ranking
 
-- **Version** 0.1.0
+- **Version** 0.1.1
 - **Status** bounded mathematical derivation and exact certificate checks
 - **Author** Richard George Davis
 - **AI assistance** AI assisted the derivation and checking. An independent AI challenge reconstructed the inequalities and certificates. No human specialist review is claimed.
@@ -41,7 +41,7 @@ Run the following from the repository root.
 
     python3 artifacts/configured-sieve-first-event-boundary/verify.py
 
-The script checks the wheel, rational constants and modular certificates. It does not expand the enormous cutoff products or calculate full probability distributions. The proof supplies the general comparison.
+The script checks the wheel, rational constants, both logarithmic lower bounds and modular certificates. It does not expand the enormous cutoff products or calculate full probability distributions. The proof supplies the general comparison.
 
 ## Context and limits
 

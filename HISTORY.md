@@ -5,6 +5,10 @@
 
 # Release and addition history
 
+## Unreleased — 2026-12-18, configured sieve verifier coverage
+
+- Added the explicit second logarithmic lower-bound check to the [configured sieve verifier](artifacts/configured-sieve-first-event-boundary/README.md). Version 0.1.1 preserves the theorem and certificates.
+
 ## Unreleased — 2026-12-15, configured sieve bound clarification
 
 - Clarified the two normalised inequality margins and the shared-draw and no-survivor conventions in the [configured sieve record](artifacts/configured-sieve-first-event-boundary/README.md). The theorem, certificates and verifier are unchanged.

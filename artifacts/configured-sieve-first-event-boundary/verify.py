@@ -34,5 +34,6 @@ require(earlier == Q(909909, 1000000), "earlier constant")
 require(1 - 2*r/100 - earlier == Q(10399, 4000000), "first gap")
 require(1 - 2*r/220 == Q(153637, 160000), "second lower bound")
 require(1 - 2*r/220 - Q(24, 25) == Q(37, 160000), "second gap")
-require(Q(56, 81) > Q(11, 16) and 145*Q(56, 81) > 100, "log bounds")
+require(Q(56, 81) > Q(11, 16) and 145*Q(56, 81) > 100
+        and 320*Q(56, 81) > 220, "log bounds")
 print("Exact rational comparisons verified")
