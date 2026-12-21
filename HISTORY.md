@@ -5,6 +5,10 @@
 
 # Release and addition history
 
+## Unreleased — 2026-12-21, infinite traces
+
+- Added [the prefix regret limit](artifacts/prefix-regret-limit/README.md), version 0.1.0, distinguishing individual resolution from a common deadline.
+
 ## Unreleased — 2026-12-21, two bounded comparisons
 
 - Added the [matching formula](artifacts/observation-regret-matching/README.md) and [separated window estimate](artifacts/separated-window-rate/README.md) with proofs and counterexamples. Both are version 0.1.0.

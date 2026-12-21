@@ -15,6 +15,8 @@ Research artifacts added later must identify their question, bounded claim, sour
 
 ## Public artifacts on main
 
+- [Every signal arrives. How long should a monitor wait?](artifacts/prefix-regret-limit/README.md) — `0.1.0`, a bounded derivation relating worst classification error at long deadlines to intersections of label closures.
+
 - [How much can one observation lose to another?](artifacts/observation-regret-matching/README.md) — `0.1.0`, bounded derivation of worst-case excess classification error for deterministic observations under a shared prior.
 - [A sharper rate bound from separated windows](artifacts/separated-window-rate/README.md) — `0.1.0`, bounded derivation of a geometric improvement with a finite error term. No formal verification or stronger endpoint claimed.
 
