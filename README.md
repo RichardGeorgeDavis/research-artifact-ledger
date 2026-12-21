@@ -15,6 +15,9 @@ Research artifacts added later must identify their question, bounded claim, sour
 
 ## Public artifacts on main
 
+- [How much can one observation lose to another?](artifacts/observation-regret-matching/README.md) — `0.1.0`, bounded derivation of worst-case excess classification error for deterministic observations under a shared prior.
+- [A sharper rate bound from separated windows](artifacts/separated-window-rate/README.md) — `0.1.0`, bounded derivation of a geometric improvement with a finite error term. No formal verification or stronger endpoint claimed.
+
 - [A protected residue changes the first-event ranking](artifacts/configured-sieve-first-event-boundary/README.md) — `0.1.0`, a configured-law boundary theorem with exact certificates. It makes no actual-prime forecast claim.
 - [Conditional diagnosis preserves alerts with a shorter prefix code](artifacts/conditional-diagnosis-prefix-coding/README.md) — `0.1.1`, bounded prefix-code proof and delayed-block example. The payload comparison excludes timing and implementation costs.
 

@@ -5,6 +5,10 @@
 
 # Release and addition history
 
+## Unreleased — 2026-12-21, two bounded comparisons
+
+- Added the [matching formula](artifacts/observation-regret-matching/README.md) and [separated window estimate](artifacts/separated-window-rate/README.md) with proofs and counterexamples. Both are version 0.1.0.
+
 ## Unreleased — 2026-12-18, configured sieve verifier coverage
 
 - Added the explicit second logarithmic lower-bound check to the [configured sieve verifier](artifacts/configured-sieve-first-event-boundary/README.md). Version 0.1.1 preserves the theorem and certificates.
