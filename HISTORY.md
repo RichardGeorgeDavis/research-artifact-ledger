@@ -5,6 +5,10 @@
 
 # Release and addition history
 
+## Unreleased — 2026-12-21, RGD.cx companions
+
+- Linked separate RGD.cx companion articles for observation regret matching and separated window rates. The derivations and version numbers remain unchanged. Deployment is pending.
+
 ## Unreleased — 2026-12-21, infinite traces
 
 - Added [the prefix regret limit](artifacts/prefix-regret-limit/README.md), version 0.1.0, distinguishing individual resolution from a common deadline.

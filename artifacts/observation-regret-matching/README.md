@@ -35,3 +35,5 @@ This is a fixed-target comparison. [Rauh et al., Coarse-graining and the Blackwe
 Richard George Davis research programme. AI-assisted mathematical development and exposition on 21 December 2026 (SAST). An independent AI derivation supplied the matching argument and a separate AI check derived the binary zero-gap criterion and reviewed the multi-label proof and examples. The examples can be verified by the counts above. No human specialist review or field priority is claimed. All examples and exposition were prepared for this record. No third-party data or code are included and no open licence is granted.
 
 Initial version. Cite the repository commit and this path. Report corrections through the repository issue tracker.
+
+RGD.cx companion article: https://rgd.cx/articles/how-much-can-one-observation-lose-to-another . The article explains this bounded result; deployment is pending.

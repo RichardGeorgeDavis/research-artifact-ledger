@@ -39,3 +39,5 @@ For fixed W the correction eventually falls below the strict margin. Intersect t
 Richard George Davis research programme. AI-assisted derivation and exposition on 21 December 2026 (SAST). The pinned OpenAI mathematics sources supply the premises and baseline. The rectangle comparison and packing argument above can be checked directly. An independent AI source and mathematics challenge checked the quantifier order, sharpness and finite caveat. No human specialist review, Lean verification of this modification or priority claim. No third-party source text or code redistributed. No open licence granted.
 
 Initial version. Cite this path and the repository commit. Report corrections through the repository issue tracker.
+
+RGD.cx companion article: https://rgd.cx/articles/what-separation-adds-to-a-gaussian-moat-rate-bound . The article explains this bounded result; deployment is pending.
