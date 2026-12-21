@@ -5,6 +5,10 @@
 
 # Release and addition history
 
+## Unreleased — 2026-12-21, overlapping actions
+
+- Added the [acceptable-action deadline comparison](artifacts/overlapping-actions-deadline/README.md), version 0.1.0. The earlier single-label result remains unchanged.
+
 ## Unreleased — 2026-12-21, RGD.cx companions
 
 - Linked separate RGD.cx companion articles for observation regret matching and separated window rates. The derivations and version numbers remain unchanged. Deployment is pending.
