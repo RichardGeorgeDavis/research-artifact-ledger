@@ -51,3 +51,5 @@ A known error ceiling does not identify a Bayes action without the prior. The gr
 Richard George Davis research programme, AI-assisted development and exposition, 21 December 2026 (SAST). Independent AI checks examined the finite game, compactness argument, graph criterion and example. They flagged the distinction between randomised and deterministic rules and corrected the tick count in the bounded example. The inequalities and examples above can be checked by hand. No human review or claim of priority. Original exposition with no third-party code or datasets included. No open licence granted.
 
 Initial version. Cite this path and repository commit. Report corrections through the repository issue tracker.
+
+RGD.cx companion article: https://rgd.cx/articles/when-several-actions-would-work-how-long-must-a-monitor-wait . The [site source](https://github.com/RichardGeorgeDavis/rgd.cx/blob/d98005f60fcd674e432092ae41b2d25c1f9c822e/data/manual-articles/when-several-actions-would-work-how-long-must-a-monitor-wait.md) explains this bounded result; deployment is pending.
