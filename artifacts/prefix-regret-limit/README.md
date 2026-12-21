@@ -37,3 +37,5 @@ A monitor designer can use this distinction to challenge a promised fixed deadli
 Richard George Davis research programme. AI-assisted development and exposition on 21 December 2026 (SAST). An independent AI check reconstructed the prefix and closure argument and tested the excluded limit. The displayed constructions permit verification by hand. No human specialist review, priority claim, third-party data or redistributed source code. No open licence granted.
 
 Initial version. Cite this path and its repository commit. Report corrections through the repository issue tracker.
+
+RGD.cx companion article: https://rgd.cx/articles/every-signal-arrives-how-long-should-a-monitor-wait . The article explains this bounded result; deployment is pending.
