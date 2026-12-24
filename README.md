@@ -15,6 +15,8 @@ Research artifacts added later must identify their question, bounded claim, sour
 
 ## Public artifacts on main
 
+- [When can a different record improve a decision?](artifacts/correction-regret/README.md) — `0.1.0`, worst excess error between two finite records when several repairs may work.
+
 - [What does it cost to forget which questions mattered?](artifacts/inherited-questions/README.md) — `0.1.0`, exact reply sizes for a four-switch record with and without the original question context.
 
 - [When several actions would work, how long must an observer wait?](artifacts/overlapping-actions-deadline/README.md) — `0.1.0`, bounded derivation of worst deadline error for overlapping acceptable actions and a stopping test for exact finite graphs.

@@ -5,6 +5,10 @@
 
 # Release and addition history
 
+## Unreleased — 2026-12-24, correction and decision records
+
+- Added the [finite comparison of records for overlapping repairs](artifacts/correction-regret/README.md) and its checker, version 0.1.0. This combines two earlier comparisons without revising their conclusions.
+
 ## Unreleased — 2026-12-24, inherited questions
 
 - Added the [four-switch handover comparison](artifacts/inherited-questions/README.md) and its exhaustive checker, version 0.1.0. The earlier stopping result is unchanged.
