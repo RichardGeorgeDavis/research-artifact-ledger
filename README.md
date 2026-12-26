@@ -15,6 +15,7 @@ Research artifacts added later must identify their question, bounded claim, sour
 
 ## Public artifacts on main
 
+- [Which bit should survive a repair?](artifacts/repair-evidence/README.md) — `0.1.0`, a two-file example comparing replacement cost with later diagnosis.
 - [When can a different record improve a decision?](artifacts/correction-regret/README.md) — `0.1.0`, worst excess error between two finite records when several repairs may work.
 
 - [What does it cost to forget which questions mattered?](artifacts/inherited-questions/README.md) — `0.1.0`, exact reply sizes for a four-switch record with and without the original question context.

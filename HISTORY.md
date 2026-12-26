@@ -5,6 +5,10 @@
 
 # Release and addition history
 
+## Unreleased — 2026-12-26, evidence after repair
+
+- Added [Which bit should survive a repair?](artifacts/repair-evidence/README.md) and its finite policy checker. No earlier result changed.
+
 ## Unreleased — 2026-12-24, correction and decision records
 
 - Added the [finite comparison of records for overlapping repairs](artifacts/correction-regret/README.md) and its checker, version 0.1.0. This combines two earlier comparisons without revising their conclusions.
