@@ -5,6 +5,10 @@
 
 # Release and addition history
 
+## Unreleased — 2026-12-27, decisions after source exclusions
+
+- Added [The answer stayed yes. Did the correction travel far enough?](artifacts/exclusion-records/README.md) with two exact message counts for a passing threshold claim and a finite checker.
+
 ## Unreleased — 2026-12-26, attribution audit
 
 - Added [How much must a reviewer reread to locate a misplaced credit?](artifacts/attribution-audit/README.md) with a bounded comparison of detection, location, read cost and replacement evidence.
