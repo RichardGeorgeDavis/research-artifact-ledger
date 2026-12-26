@@ -5,6 +5,10 @@
 
 # Release and addition history
 
+## Unreleased — 2026-12-26, attribution audit
+
+- Added [How much must a reviewer reread to locate a misplaced credit?](artifacts/attribution-audit/README.md) with a bounded comparison of detection, location, read cost and replacement evidence.
+
 ## Unreleased — 2026-12-26, observer attribution
 
 - Added [Which observer said it?](artifacts/observer-attribution/README.md) with a finite counting argument and a reversible code for later source selection.

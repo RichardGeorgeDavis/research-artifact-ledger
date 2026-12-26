@@ -15,6 +15,7 @@ Research artifacts added later must identify their question, bounded claim, sour
 
 ## Public artifacts on main
 
+- [How much must a reviewer reread to locate a misplaced credit?](artifacts/attribution-audit/README.md) — `0.1.0`, an interval audit and the cost of repeated checks.
 - [Which observer said it?](artifacts/observer-attribution/README.md) — `0.1.0`, the exact cost of recovering names from window counts.
 - [Did the reports ever agree at the same time?](artifacts/agreement-windows/README.md) — `0.1.0`, what a later reviewer can establish from time windows.
 - [How many file owners must a dispatcher ask?](artifacts/distributed-stopping/README.md) — `0.1.0`, an exact query rule for repair and later diagnosis.
