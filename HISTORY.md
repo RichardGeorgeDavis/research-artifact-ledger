@@ -5,6 +5,10 @@
 
 # Release and addition history
 
+## Unreleased — 2026-12-26, distributed observation
+
+- Added [How many file owners must a dispatcher ask?](artifacts/distributed-stopping/README.md) and its finite decision-tree checker. The two-file message example remains unchanged.
+
 ## Unreleased — 2026-12-26, evidence after repair
 
 - Added [Which bit should survive a repair?](artifacts/repair-evidence/README.md) and its finite policy checker. No earlier result changed.
