@@ -5,6 +5,10 @@
 
 # Release and addition history
 
+## Unreleased — 2026-12-26, observer attribution
+
+- Added [Which observer said it?](artifacts/observer-attribution/README.md) with a finite counting argument and a reversible code for later source selection.
+
 ## Unreleased — 2026-12-26, agreement over time
 
 - Added [Did the reports ever agree at the same time?](artifacts/agreement-windows/README.md) and an exhaustive comparison of two ways to preserve answers under incomplete histories.
