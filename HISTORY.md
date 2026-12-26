@@ -8,6 +8,7 @@
 ## Unreleased — 2026-12-27, decisions after source exclusions
 
 - Added [The answer stayed yes. Did the correction travel far enough?](artifacts/exclusion-records/README.md) with two exact message counts for a passing threshold claim and a finite checker.
+- Linked the RGD.cx companion article source at `bcde03ee5fdd9ccc5b4e17f8eda4e98f77a361c1`, including its published status and conceptual cover image. The source link does not establish deployment or a live route.
 
 ## Unreleased — 2026-12-26, attribution audit
 
