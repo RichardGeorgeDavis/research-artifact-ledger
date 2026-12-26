@@ -5,6 +5,10 @@
 
 # Release and addition history
 
+## Unreleased — 2026-12-26, agreement over time
+
+- Added [Did the reports ever agree at the same time?](artifacts/agreement-windows/README.md) and an exhaustive comparison of two ways to preserve answers under incomplete histories.
+
 ## Unreleased — 2026-12-26, distributed observation
 
 - Added [How many file owners must a dispatcher ask?](artifacts/distributed-stopping/README.md) and its finite decision-tree checker. The two-file message example remains unchanged.
