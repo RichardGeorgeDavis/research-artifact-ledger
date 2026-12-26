@@ -8,6 +8,7 @@
 ## Unreleased — 2026-12-26, attribution audit
 
 - Added [How much must a reviewer reread to locate a misplaced credit?](artifacts/attribution-audit/README.md) with a bounded comparison of detection, location, read cost and replacement evidence.
+- Recorded the RGD.cx companion source revision `61ed0aa126ba2f74f0fbc01d16497a0790470d5d`, committed and pushed on 26 December 2026. The site was not deployed; no live route is asserted.
 
 ## Unreleased — 2026-12-26, observer attribution
 
