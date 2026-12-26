@@ -59,4 +59,6 @@ Run [check.py](check.py) with Python 3.10 or later and assertions enabled. It bu
 
 [Colored range queries](https://users.dcc.uchile.cl/~gnavarro/ps/tcs12.3.pdf) provide background on counting distinct items and previous occurrences. [Buneman, Khanna and Tan](https://www.research.ed.ac.uk/en/publications/why-and-where-a-characterization-of-data-provenance/) distinguish questions about data origins. This worked derivation asks how many assignments of names remain after aggregation and what later selection costs. It makes no claim of literature priority.
 
+The RGD.cx companion, [Can You Still Name the Desk?](https://github.com/RichardGeorgeDavis/rgd.cx/blob/f3edc8216b8e636f4bfdbd938717bcc11c9b30c7/data/manual-articles/can-you-still-name-the-desk.md), explains the finite source-selection promise in article form and keeps recoverability distinct from credibility. Its source is committed to RGD.cx `main`; site deployment is pending.
+
 Initial version for the Richard George Davis research programme. Original synthetic inputs, AI-assisted argument, exposition and code. Independent AI challenges recovered the two-name grouping rule and the product argument. A separate JavaScript enumeration reproduced the four rows and checked each class size. No human specialist review, formal verification or operational deployment study.

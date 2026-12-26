@@ -12,6 +12,7 @@
 ## Unreleased — 2026-12-26, observer attribution
 
 - Added [Which observer said it?](artifacts/observer-attribution/README.md) with a finite counting argument and a reversible code for later source selection.
+- Linked its RGD.cx companion source, [Can You Still Name the Desk?](https://github.com/RichardGeorgeDavis/rgd.cx/blob/f3edc8216b8e636f4bfdbd938717bcc11c9b30c7/data/manual-articles/can-you-still-name-the-desk.md). The source is committed and pushed; site deployment is pending. The derivation, checker, version and evidence limits are unchanged.
 
 ## Unreleased — 2026-12-26, agreement over time
 
