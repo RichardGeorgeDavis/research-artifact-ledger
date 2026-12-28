@@ -5,6 +5,10 @@
 
 # Release and addition history
 
+## Unreleased — 2026-12-28, shared history
+
+- Added [Which event orders must we keep?](artifacts/shared-order/README.md) with a proof and six decision-tree comparisons.
+
 ## Unreleased — 2026-12-28, coherent observations
 
 - Added [Was there a moment when both answers were true?](artifacts/coherence-witness/README.md) with a finite argument and a transcript checker.
