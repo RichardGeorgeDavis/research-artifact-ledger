@@ -5,6 +5,10 @@
 
 # Release and addition history
 
+## Unreleased — 2026-12-28, fallible checks
+
+- Added [When the check itself can be wrong](artifacts/fallible-checks/README.md) with exact lookup costs for a three-row register.
+
 ## Unreleased — 2026-12-28, shared exception
 
 - Added [When one answer settles other records](artifacts/shared-exception/README.md) with exact bounds and finite decision-tree checks.

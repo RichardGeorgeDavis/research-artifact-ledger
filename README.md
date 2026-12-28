@@ -15,6 +15,7 @@ Research artifacts added later must identify their question, bounded claim, sour
 
 ## Public artifacts on main
 
+- [When the check itself can be wrong](artifacts/fallible-checks/README.md) — `0.1.0`, detection, correction and whole-source faults.
 - [When one answer settles other records](artifacts/shared-exception/README.md) — `0.1.0`, fixed and adaptive checks under one shared omission.
 - [When the only match is wrong](artifacts/record-matching/README.md) — `0.1.0`, missing candidates and the cost of verifying identities or a shared decision.
 - [The names changed. Did the groups survive?](artifacts/grouping-survival/README.md) — `0.1.0`, minimum comparisons with and without a missing answer.
