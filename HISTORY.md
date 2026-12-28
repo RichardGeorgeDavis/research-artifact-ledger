@@ -8,6 +8,7 @@
 ## Unreleased — 2026-12-28, source independence
 
 - Added [Can we trust the witnesses to describe their own sources?](artifacts/source-independence/README.md) with a five-outlet comparison of provenance questions and register checks.
+- Linked the [RGD.cx companion article source](https://github.com/RichardGeorgeDavis/rgd.cx/blob/91873393a2b0b9405632aae6920b902310586c1d/data/manual-articles/what-matching-reports-cannot-reveal-about-their-sources.md), marked published with conceptual featured art. The source was pushed; the site was not deployed, so no live route is asserted.
 
 ## Unreleased — 2026-12-28, fallible checks
 

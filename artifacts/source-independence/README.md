@@ -45,4 +45,6 @@ The model assumes truthful outlets can see the actual arrangement. If every outl
 
 [Byzantine quorum systems](https://malkhi.com/files/byzquorums-STOC1997.pdf) provide related work on sets of possible failures. [W3C PROV-DM](https://www.w3.org/TR/prov-dm/) describes how to record derivations. This example prices questions about the failure arrangement itself. It makes no claim of priority or measured reliability.
 
+RGD.cx companion: [What Matching Reports Cannot Reveal About Their Sources](https://github.com/RichardGeorgeDavis/rgd.cx/blob/91873393a2b0b9405632aae6920b902310586c1d/data/manual-articles/what-matching-reports-cannot-reveal-about-their-sources.md). The site source is marked `published` and includes a conceptual featured image; this source commit does not establish that the route is deployed or live.
+
 Initial AI-assisted example and code for the Richard George Davis research programme. A second implementation checked the mandatory arrangement and joint depths and the known-arrangement controls after correction of its reply domain. No independent human or formal verification. Repository reuse terms apply. Cite version and commit. Report corrections via the [issue tracker](https://github.com/RichardGeorgeDavis/research-artifact-ledger/issues).
