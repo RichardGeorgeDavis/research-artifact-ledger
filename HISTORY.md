@@ -5,6 +5,10 @@
 
 # Release and addition history
 
+## Unreleased — 2026-12-28, record matching
+
+- Added [When the only match is wrong](artifacts/record-matching/README.md) with a two-row counterexample and exhaustive four-row lookup costs.
+
 ## Unreleased — 2026-12-28, grouping survival
 
 - Added [The names changed. Did the groups survive?](artifacts/grouping-survival/README.md) with a proof and exhaustive small-case checks.
