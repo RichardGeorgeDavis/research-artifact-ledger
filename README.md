@@ -15,6 +15,7 @@ Research artifacts added later must identify their question, bounded claim, sour
 
 ## Public artifacts on main
 
+- [When one answer settles other records](artifacts/shared-exception/README.md) — `0.1.0`, fixed and adaptive checks under one shared omission.
 - [When the only match is wrong](artifacts/record-matching/README.md) — `0.1.0`, missing candidates and the cost of verifying identities or a shared decision.
 - [The names changed. Did the groups survive?](artifacts/grouping-survival/README.md) — `0.1.0`, minimum comparisons with and without a missing answer.
 - [When every observer can stop but no fixed record is enough](artifacts/shared-order/infinite.md) — `0.1.0`, a limit of the event-order test for two infinite logs.

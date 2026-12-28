@@ -5,6 +5,10 @@
 
 # Release and addition history
 
+## Unreleased — 2026-12-28, shared exception
+
+- Added [When one answer settles other records](artifacts/shared-exception/README.md) with exact bounds and finite decision-tree checks.
+
 ## Unreleased — 2026-12-28, record matching
 
 - Added [When the only match is wrong](artifacts/record-matching/README.md) with a two-row counterexample and exhaustive four-row lookup costs.
