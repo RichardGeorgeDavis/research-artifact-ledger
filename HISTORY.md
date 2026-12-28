@@ -8,6 +8,7 @@
 ## Unreleased — 2026-12-28, grouping survival
 
 - Added [The names changed. Did the groups survive?](artifacts/grouping-survival/README.md) with a proof and exhaustive small-case checks.
+- Linked the [RGD.cx companion article source](https://github.com/RichardGeorgeDavis/rgd.cx/blob/5d7411cb0b2c4a285eaf1410835a23909ad478e2/data/manual-articles/the-names-changed-did-the-groups-survive.md), marked published with a conceptual featured image. It was committed and pushed; the site was not deployed and no live route is asserted.
 
 ## Unreleased — 2026-12-28, infinite logs
 
