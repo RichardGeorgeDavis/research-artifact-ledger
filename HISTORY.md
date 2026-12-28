@@ -5,6 +5,10 @@
 
 # Release and addition history
 
+## Unreleased — 2026-12-28, infinite logs
+
+- Extended the shared history example with a [finite-prefix argument and a counterexample](artifacts/shared-order/infinite.md). The finite checker is unchanged.
+
 ## Unreleased — 2026-12-28, shared history
 
 - Added [Which event orders must we keep?](artifacts/shared-order/README.md) with a proof and six decision-tree comparisons.
