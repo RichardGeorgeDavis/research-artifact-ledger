@@ -17,7 +17,7 @@
 ## Unreleased — 2026-12-28, shared exception
 
 - Added [When one answer settles other records](artifacts/shared-exception/README.md) with exact bounds and finite decision-tree checks.
-- Linked the [RGD.cx companion article source](https://github.com/RichardGeorgeDavis/rgd.cx/blob/5644cf9c9cfacd4fdc85fd95dcfdfaf3b3cf78fc/data/manual-articles/when-one-answer-settles-other-records.md). The source is marked published and includes a conceptual featured image; it was committed and pushed, but the site was not deployed and no live route is asserted. The derivation, checker and artifact version remain unchanged.
+- Linked the [RGD.cx companion article source](https://github.com/RichardGeorgeDavis/rgd.cx/blob/7e4832ba2f8dd30a4f3e7ecaaa444558ddc25146/data/manual-articles/when-one-answer-settles-other-records.md). The source is marked published and includes a conceptual featured image; it was committed and pushed, but the site was not deployed and no live route is asserted. The derivation, checker and artifact version remain unchanged.
 
 ## Unreleased — 2026-12-28, record matching
 
