@@ -5,6 +5,10 @@
 
 # Release and addition history
 
+## Unreleased — 2026-12-28, arrivals and withdrawals
+
+- Added [When a new instruction takes priority](artifacts/priority-arrivals/README.md) with two finite arguments and an exhaustive small-case check.
+
 ## Unreleased — 2026-12-28, priority decisions
 
 - Added [Which backup can change the answer?](artifacts/priority-records/README.md) with a proof, failed shortcut and finite checker.
