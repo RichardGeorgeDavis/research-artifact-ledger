@@ -12,6 +12,7 @@
 ## Unreleased — 2026-12-28, priority decisions
 
 - Added [Which backup can change the answer?](artifacts/priority-records/README.md) with a proof, failed shortcut and finite checker.
+- Linked the priority-records packet to its RGD.cx article source at `0de354dd67de2fac53cf3f14158c8f993e6d8fde`. The article source is marked published but has not been deployed; no live route is asserted.
 
 ## Unreleased — 2026-12-27, decisions after source exclusions
 

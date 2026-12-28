@@ -36,6 +36,8 @@ A tempting shortcut counts any later opposite answer. With bits 0,1 and fallback
 
 The [threshold example](../exclusion-records/README.md) counts support. Priority can reverse an answer several times. The selection rule is a simple [decision list](https://pmc.ncbi.nlm.nih.gov/articles/PMC2330334/). The question here concerns its behaviour on bounded withdrawals. New arrivals, changed priorities, new answers or requests for the selected name require a fresh analysis. Accumulating withdrawals require a budget for the union.
 
+An accompanying [RGD.cx article source](https://github.com/RichardGeorgeDavis/rgd.cx/blob/0de354dd67de2fac53cf3f14158c8f993e6d8fde/data/manual-articles/which-backup-can-change-the-answer.md) explains the example for a wider audience. It is marked published in RGD.cx source but has not been deployed; no live route is asserted.
+
 Run [check.py](check.py) with Python 3.10 or later and assertions enabled. It compares direct first-survivor lookup, decoding, equivalence in both directions and the count for all binary lists and both fallbacks through six names. Expect the two rows and PASS 1538 2353946.
 
 Initial version for the Richard George Davis research programme. AI-assisted original argument, examples and code. Independent AI checks challenged the proof and reproduced the rows. No human specialist review, field trial or priority claim. Cite this version with its commit. Report corrections through the [issue tracker](https://github.com/RichardGeorgeDavis/research-artifact-ledger/issues). Repository reuse terms apply.
