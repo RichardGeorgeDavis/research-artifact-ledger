@@ -44,6 +44,8 @@ The eight-test design is specific to that reference and that question. It need n
 
 Related [partition learning](https://arxiv.org/abs/2505.05009) asks how to recover unknown groups. This example verifies a known pattern. The [earlier event-order example](https://github.com/RichardGeorgeDavis/research-artifact-ledger/blob/e0be61f30055b2eced82d515f369891b56e739e0/artifacts/shared-order/README.md) illustrates why a fixed record must be judged against what the recipient may later ask.
 
+The RGD.cx companion article source is marked published and includes a conceptual featured image. It was committed at [`5d7411cb0b2c4a285eaf1410835a23909ad478e2`](https://github.com/RichardGeorgeDavis/rgd.cx/blob/5d7411cb0b2c4a285eaf1410835a23909ad478e2/data/manual-articles/the-names-changed-did-the-groups-survive.md); the site was not deployed, so no live route is asserted.
+
 Run [check.py](check.py) with Python 3.10 or later and assertions enabled. For every alternative grouping, a chosen test set must expose more differing pairs than can be lost. The script tries sets by increasing size for all 75 reference partitions on one through five records and the displayed examples. It prints None for impossible cases and ends with PASS 75.
 
 Initial version for the Richard George Davis research programme. Original AI-assisted argument, examples and code. Independent AI checks challenged the proof and enumerated the examples. No literature priority, practical saving, human specialist review or recovery of historical truth claimed. Cite the version and commit. Report corrections through the [issue tracker](https://github.com/RichardGeorgeDavis/research-artifact-ledger/issues). Repository reuse terms apply.
