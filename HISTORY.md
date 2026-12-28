@@ -5,6 +5,10 @@
 
 # Release and addition history
 
+## Unreleased — 2026-12-28, grouping survival
+
+- Added [The names changed. Did the groups survive?](artifacts/grouping-survival/README.md) with a proof and exhaustive small-case checks.
+
 ## Unreleased — 2026-12-28, infinite logs
 
 - Extended the shared history example with a [finite-prefix argument and a counterexample](artifacts/shared-order/infinite.md). The finite checker is unchanged.
