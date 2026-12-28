@@ -8,6 +8,7 @@
 ## Unreleased — 2026-12-28, coherent observations
 
 - Added [Was there a moment when both answers were true?](artifacts/coherence-witness/README.md) with a finite argument and a transcript checker.
+- Linked its RGD.cx companion article source at `3f110bdf8b8abbacffb1e843ce2736435896dc89`. The source is marked published and includes a conceptual cover image; deployment is pending, so no live route is asserted.
 
 ## Unreleased — 2026-12-28, arrivals and withdrawals
 
