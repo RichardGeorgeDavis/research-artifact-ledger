@@ -8,6 +8,7 @@
 ## Unreleased — 2026-12-28, arrivals and withdrawals
 
 - Added [When a new instruction takes priority](artifacts/priority-arrivals/README.md) with two finite arguments and an exhaustive small-case check.
+- Linked its RGD.cx companion article source at `b8584af404bcf3ad3e3aa85c386781d12e4aeeb0`. The source is marked published and includes a conceptual cover image; deployment is pending, so no live route is asserted.
 
 ## Unreleased — 2026-12-28, priority decisions
 

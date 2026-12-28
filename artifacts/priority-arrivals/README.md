@@ -43,6 +43,8 @@ For six alternating instructions and budget two, allowing arrivals increases the
 
 A previously unavailable name is already in this catalogue. A wholly new name, a reordered list, changed instruction text, notices guaranteed to change state or a demand for the winner's identity changes the problem. The counts describe information, without a claim about encoding speed, actual storage savings or priority in the literature.
 
+An accompanying [RGD.cx article source](https://github.com/RichardGeorgeDavis/rgd.cx/blob/b8584af404bcf3ad3e3aa85c386781d12e4aeeb0/data/manual-articles/the-quiet-instruction-that-can-block-a-new-one.md) explains the model for a wider audience and includes a conceptual cover image. It is marked published in RGD.cx source but has not been deployed; no live route is asserted.
+
 Run [check.py](check.py) with Python 3.10 or later and assertions enabled. It enumerates every binary catalogue of lengths one through six, both fallbacks, all budgets, hidden subsets and notices. It checks decoding, boundary recovery, equivalence in both directions, the upper bound and alternating attainment. The two mixed rows precede PASS 1536 19347200. The withdrawal columns come from the earlier linked proof and checker.
 
 Initial version for the Richard George Davis research programme. Original AI-assisted proof, examples and code. Independent AI checks reproduced the mixed rows and challenged both arguments. No human specialist review or field trial. Cite this version and commit. Report corrections through the [issue tracker](https://github.com/RichardGeorgeDavis/research-artifact-ledger/issues). Repository reuse terms apply.
