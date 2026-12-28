@@ -15,6 +15,7 @@ Research artifacts added later must identify their question, bounded claim, sour
 
 ## Public artifacts on main
 
+- [Which backup can change the answer?](artifacts/priority-records/README.md) — `0.1.0`, exact record counts for priority decisions after withdrawals.
 - [The answer stayed yes. Did the correction travel far enough?](artifacts/exclusion-records/README.md) — `0.1.0`, what a decision record needs after named exclusions.
 - [How much must a reviewer reread to locate a misplaced credit?](artifacts/attribution-audit/README.md) — `0.1.0`, an interval audit and the cost of repeated checks.
 - [Which observer said it?](artifacts/observer-attribution/README.md) — `0.1.0`, the exact cost of recovering names from window counts.

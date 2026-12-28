@@ -5,6 +5,10 @@
 
 # Release and addition history
 
+## Unreleased — 2026-12-28, priority decisions
+
+- Added [Which backup can change the answer?](artifacts/priority-records/README.md) with a proof, failed shortcut and finite checker.
+
 ## Unreleased — 2026-12-27, decisions after source exclusions
 
 - Added [The answer stayed yes. Did the correction travel far enough?](artifacts/exclusion-records/README.md) with two exact message counts for a passing threshold claim and a finite checker.
