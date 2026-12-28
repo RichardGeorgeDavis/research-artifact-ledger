@@ -5,6 +5,10 @@
 
 # Release and addition history
 
+## Unreleased — 2026-12-28, source independence
+
+- Added [Can we trust the witnesses to describe their own sources?](artifacts/source-independence/README.md) with a five-outlet comparison of provenance questions and register checks.
+
 ## Unreleased — 2026-12-28, fallible checks
 
 - Added [When the check itself can be wrong](artifacts/fallible-checks/README.md) with exact lookup costs for a three-row register.
