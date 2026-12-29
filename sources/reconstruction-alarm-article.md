@@ -4,13 +4,13 @@ Status: `source map`
 
 Ledger basis: `caa082e8fc183ddc0e0724a38dffdd1251c5b9e9` · artifact `0.1.0`
 
-Companion site source: [When a Reconstruction Cannot Check Its Own Assumption](https://github.com/RichardGeorgeDavis/rgd.cx/blob/84396111c121365f3b2b5a07e4af42a98cca679c/data/manual-articles/when-a-reconstruction-cannot-check-its-own-assumption.md), with its [featured image](https://github.com/RichardGeorgeDavis/rgd.cx/blob/84396111c121365f3b2b5a07e4af42a98cca679c/public/media/articles/a-reconstruction-cannot-check-its-own-assumption-featured.png). The site source is marked `published` and pushed. No build or deployment occurred, so no live route is asserted.
+Companion site source: [When a Reconstruction Cannot Check Its Own Assumption](https://github.com/RichardGeorgeDavis/rgd.cx/blob/d6b12a939bc56da63fdcc69d903b905990b508b6/data/manual-articles/when-a-reconstruction-cannot-check-its-own-assumption.md), with its [featured image](https://github.com/RichardGeorgeDavis/rgd.cx/blob/d6b12a939bc56da63fdcc69d903b905990b508b6/public/media/articles/a-reconstruction-cannot-check-its-own-assumption-featured.png). The site source is marked `published` and pushed. No build or deployment occurred, so no live route is asserted.
 
 ## Question and bounded claim
 
 Question: in a finite dispatch model with a claimed displacement limit, how many distinct labels are needed to identify jobs under that limit, identify compliant jobs while detecting failures, or detect failures alone?
 
-Bounded claim: for `n` dispatch positions, claimed limit `d` and an outer failure limit `D` with `d < D ≤ n − 1`, the three respective minima are `min(n, 2d)`, `min(n, d + D + 1)` and `min(n, d + D + 1, 2(n − 1 − d) + 1)`. The alarm must reject every violation within the outer limit and no compliant order. These are guarantees in the stated synthetic model, not claims about a real process or monitor.
+Bounded claim: for `n` dispatch positions and integer limits `1 ≤ d < D ≤ n − 1`, the three respective minima are `min(n, 2d)`, `min(n, d + D + 1)` and `min(n, d + D + 1, 2(n − 1 − d) + 1)`. The alarm must reject every violation within the outer limit and no compliant order. These are guarantees in the stated synthetic model, not claims about a real process or monitor.
 
 ## Claim-to-source map
 
