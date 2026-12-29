@@ -16,3 +16,4 @@ This index lists source-map documents for public artifacts on `main`; some artif
 - [Neutral-scalar wormhole transmission](neutral-scalar-wormhole-transmission.md) — version-pinned source map for resonance, A/2 observables and finite-time interpretation.
 - [Sampler subquery-consistency toy](sampler-subquery-consistency-toy.md) — source map and theorem-boundary notes for the finite equal-fibre teaching example.
 - [Finite slicing-covariance orbit test](slicing-covariance-orbit.md) — source mapping and limits for the matched-boundary synthetic ratio test.
+- [Inspector-stop process-record article](inspector-stop-process-record-article.md) — claim-to-source map for the derivative site article; no new research result.

@@ -13,6 +13,7 @@
 
 - Added [Who checks the inspector?](artifacts/inspector-stop/README.md) with a finite stopping criterion and executable fault examples.
 - Linked the [RGD.cx companion article source](https://github.com/RichardGeorgeDavis/rgd.cx/blob/4aa004ff1b342d1cf3e7715a4de2fe873f779335/data/manual-articles/who-checks-the-inspector.md), marked published with conceptual featured art. The source is committed and pushed; the site was not deployed, so no live route is asserted. The artifact, checker and version are unchanged.
+- Added a version-pinned [source map](sources/inspector-stop-process-record-article.md) for the RGD.cx process-record companion. It maps the synthetic claims to the existing supplement and scripts; it adds no research result or artifact version.
 
 ## Unreleased — 2026-12-28, source independence
 
