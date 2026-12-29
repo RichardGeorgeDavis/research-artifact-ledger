@@ -8,6 +8,8 @@
 ## Unreleased — 2026-12-29, reconstruction alarms
 
 - Added [Can a reconstruction detect its own failure?](artifacts/reconstruction-alarm/README.md) with a finite proof and executable checks.
+- Linked the [RGD.cx companion article source](https://github.com/RichardGeorgeDavis/rgd.cx/blob/84396111c121365f3b2b5a07e4af42a98cca679c/data/manual-articles/when-a-reconstruction-cannot-check-its-own-assumption.md), marked published with conceptual featured art. The source is committed and pushed; the site was not deployed, so no live route is asserted.
+- Added a version-pinned [source map](sources/reconstruction-alarm-article.md) for the companion article. It maps its bounded claims to the existing proof and checker; it adds no research result or artifact version.
 
 ## Unreleased — 2026-12-29, missing slot
 
