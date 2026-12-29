@@ -17,3 +17,4 @@ This index lists source-map documents for public artifacts on `main`; some artif
 - [Sampler subquery-consistency toy](sampler-subquery-consistency-toy.md) — source map and theorem-boundary notes for the finite equal-fibre teaching example.
 - [Finite slicing-covariance orbit test](slicing-covariance-orbit.md) — source mapping and limits for the matched-boundary synthetic ratio test.
 - [Inspector-stop process-record article](inspector-stop-process-record-article.md) — claim-to-source map for the derivative site article; no new research result.
+- [Missing-slot blank article](missing-slot-blank-article.md) — version-pinned claim-to-source map for the derivative site article; no new research result.

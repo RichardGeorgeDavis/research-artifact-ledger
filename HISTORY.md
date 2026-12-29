@@ -8,6 +8,8 @@
 ## Unreleased — 2026-12-29, missing slot
 
 - Added [What a missing slot remembers](artifacts/missing-slot/README.md) with a proof and a finite checker.
+- Linked the [RGD.cx companion article source](https://github.com/RichardGeorgeDavis/rgd.cx/blob/0643a8a5ff5c5a94cdb48e8e26d03f5b653a8e89/data/manual-articles/when-a-blank-keeps-the-record.md), marked published with conceptual featured art. The source is committed and pushed; the site was not deployed, so no live route is asserted.
+- Added a version-pinned [source map](sources/missing-slot-blank-article.md) for the companion article. It maps the article's bounded claims to the existing proof and checker; it adds no research result or artifact version.
 
 ## Unreleased — 2026-12-29, process records
 
