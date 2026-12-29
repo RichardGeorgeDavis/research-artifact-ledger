@@ -5,6 +5,10 @@
 
 # Release and addition history
 
+## Unreleased — 2026-12-29, process records
+
+- Added [What must the process record say?](artifacts/inspector-stop/incident.md) as an inspection supplement. The original example is unchanged.
+
 ## Unreleased — 2026-12-29, inspection
 
 - Added [Who checks the inspector?](artifacts/inspector-stop/README.md) with a finite stopping criterion and executable fault examples.

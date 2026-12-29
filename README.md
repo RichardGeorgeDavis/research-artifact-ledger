@@ -15,6 +15,7 @@ Research artifacts added later must identify their question, bounded claim, sour
 
 ## Public artifacts on main
 
+- [What must the process record say?](artifacts/inspector-stop/incident.md) — `0.1.1`, an occurrence log under shared failures.
 - [Who checks the inspector?](artifacts/inspector-stop/README.md) — `0.1.0`, stopping a dependency audit when inspectors can also fail.
 - [Can we trust the witnesses to describe their own sources?](artifacts/source-independence/README.md) — `0.1.0`, learning which sources can fail together.
 - [When the check itself can be wrong](artifacts/fallible-checks/README.md) — `0.1.0`, detection, correction and whole-source faults.
