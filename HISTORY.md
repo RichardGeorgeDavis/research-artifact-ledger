@@ -5,6 +5,10 @@
 
 # Release and addition history
 
+## Unreleased — 2026-12-29, reconstruction alarms
+
+- Added [Can a reconstruction detect its own failure?](artifacts/reconstruction-alarm/README.md) with a finite proof and executable checks.
+
 ## Unreleased — 2026-12-29, missing slot
 
 - Added [What a missing slot remembers](artifacts/missing-slot/README.md) with a proof and a finite checker.
