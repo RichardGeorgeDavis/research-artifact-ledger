@@ -5,6 +5,10 @@
 
 # Release and addition history
 
+## Unreleased — 2026-12-29, missing slot
+
+- Added [What a missing slot remembers](artifacts/missing-slot/README.md) with a proof and a finite checker.
+
 ## Unreleased — 2026-12-29, process records
 
 - Added [What must the process record say?](artifacts/inspector-stop/incident.md) as an inspection supplement. The original example is unchanged.
