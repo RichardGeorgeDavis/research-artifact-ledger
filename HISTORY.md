@@ -5,6 +5,10 @@
 
 # Release and addition history
 
+## Unreleased — 2026-12-29, inspection
+
+- Added [Who checks the inspector?](artifacts/inspector-stop/README.md) with a finite stopping criterion and executable fault examples.
+
 ## Unreleased — 2026-12-28, source independence
 
 - Added [Can we trust the witnesses to describe their own sources?](artifacts/source-independence/README.md) with a five-outlet comparison of provenance questions and register checks.

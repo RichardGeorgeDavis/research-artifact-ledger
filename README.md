@@ -15,6 +15,7 @@ Research artifacts added later must identify their question, bounded claim, sour
 
 ## Public artifacts on main
 
+- [Who checks the inspector?](artifacts/inspector-stop/README.md) — `0.1.0`, stopping a dependency audit when inspectors can also fail.
 - [Can we trust the witnesses to describe their own sources?](artifacts/source-independence/README.md) — `0.1.0`, learning which sources can fail together.
 - [When the check itself can be wrong](artifacts/fallible-checks/README.md) — `0.1.0`, detection, correction and whole-source faults.
 - [When one answer settles other records](artifacts/shared-exception/README.md) — `0.1.0`, fixed and adaptive checks under one shared omission.
