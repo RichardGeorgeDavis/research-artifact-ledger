@@ -15,7 +15,7 @@ Research artifacts added later must identify their question, bounded claim, sour
 
 ## Public artifacts on main
 
-- [Can a reconstruction detect its own failure?](artifacts/reconstruction-alarm/README.md) — `0.1.0`, label requirements for detecting a broken order promise.
+- [Can a reconstruction detect its own failure?](artifacts/reconstruction-alarm/README.md) — `0.2.0`, label requirements and [what survives a known ID swap](artifacts/reconstruction-alarm/binding.md).
 - [What a missing slot remembers](artifacts/missing-slot/README.md) — `0.1.0`, how much identity survives one loss.
 - [What must the process record say?](artifacts/inspector-stop/incident.md) — `0.1.1`, an occurrence log under shared failures.
 - [Who checks the inspector?](artifacts/inspector-stop/README.md) — `0.1.0`, stopping a dependency audit when inspectors can also fail.

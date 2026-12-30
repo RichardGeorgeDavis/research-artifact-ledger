@@ -1,10 +1,12 @@
 # Can a reconstruction detect its own failure?
 
-29 December 2026 · 0.1.0 · Finite argument with exhaustive small cases
+30 December 2026 · 0.2.0 · Finite argument with exhaustive small cases
 
 Three jobs carry the labels A, B, A. No job is supposed to move more than one place. The receiver sees A, B, A and reconstructs jobs 1, 2, 3. Under the rule, this is the only possible order. But jobs 3, 2, 1 produce exactly the same record. An independent count of three completions also agrees.
 
 A unique answer under an assumption need not confirm the assumption. To audit it, allow the histories in which it fails.
+
+[Identity-swap supplement](binding.md) · The receiver learns which IDs were exchanged. Can it correct the verdict after compression?
 
 ## Two promises
 
@@ -58,4 +60,4 @@ For n = 6 each printed row gives d, D, compliant orders, violating orders, viola
 
 [Work on diagnosability under uncertain observations](https://ijcai.org/proceedings/2016/183) provides related context for distinguishing faulty behaviour. [RFC 5236](https://www.rfc-editor.org/rfc/rfc5236.html) discusses displacement and loss in packet ordering. Our finite dispatch model fixes the pre-loss positions and prices the labels. Neither source establishes its assumptions or these bounds.
 
-Original AI-assisted proof and code for the Richard George Davis research programme. Separate AI checks addressed the joint bound, six-job cases and lost positions. No formal verification, human review, field performance or priority claim. Initial release. Repository reuse terms apply. Cite version and commit. Report corrections through the [issue tracker](https://github.com/RichardGeorgeDavis/research-artifact-ledger/issues).
+Original AI-assisted proof and code for the Richard George Davis research programme. Separate AI checks addressed the joint bound, six-job cases and lost positions. No formal verification, human review, field performance or priority claim. Original bounds released 29 December 2026. Added the identity-swap case on 30 December. Repository reuse terms apply. Cite version and commit. Report corrections through the [issue tracker](https://github.com/RichardGeorgeDavis/research-artifact-ledger/issues).

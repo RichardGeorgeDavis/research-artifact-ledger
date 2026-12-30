@@ -5,6 +5,10 @@
 
 # Release and addition history
 
+## Unreleased — 2026-12-30, reconstruction alarms 0.2.0
+
+- Added the [known identity swap](artifacts/reconstruction-alarm/binding.md), including distinct costs for the verdict, cause and true order. Earlier bounds unchanged.
+
 ## Unreleased — 2026-12-29, reconstruction alarms
 
 - Added [Can a reconstruction detect its own failure?](artifacts/reconstruction-alarm/README.md) with a finite proof and executable checks.
