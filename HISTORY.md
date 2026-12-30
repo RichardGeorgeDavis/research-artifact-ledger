@@ -5,6 +5,10 @@
 
 # Release and addition history
 
+## Unreleased — 2026-12-30, reconstruction alarms 0.3.0
+
+- Added [separated observers](artifacts/reconstruction-alarm/exchange.md), the missing check, exact communication costs and a three-meaning teaching example. Uses the established block AND result. Earlier bounds unchanged.
+
 ## Unreleased — 2026-12-30, reconstruction alarms 0.2.0
 
 - Added the [known identity swap](artifacts/reconstruction-alarm/binding.md), including distinct costs for the verdict, cause and true order. Earlier bounds unchanged.

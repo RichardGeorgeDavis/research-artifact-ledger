@@ -1,12 +1,14 @@
 # Can a reconstruction detect its own failure?
 
-30 December 2026 · 0.2.0 · Finite argument with exhaustive small cases
+30 December 2026 · 0.3.0 · Finite argument with exhaustive small cases
 
 Three jobs carry the labels A, B, A. No job is supposed to move more than one place. The receiver sees A, B, A and reconstructs jobs 1, 2, 3. Under the rule, this is the only possible order. But jobs 3, 2, 1 produce exactly the same record. An independent count of three completions also agrees.
 
 A unique answer under an assumption need not confirm the assumption. To audit it, allow the histories in which it fails.
 
 [Identity-swap supplement](binding.md) · The receiver learns which IDs were exchanged. Can it correct the verdict after compression?
+
+[Separated observers and teaching the warning](exchange.md) · What does a recipient need when neither observer holds the answer?
 
 ## Two promises
 
